@@ -6,7 +6,7 @@ Hanya memakai pustaka standar Python agar ringan.
 
 from __future__ import annotations
 
-__build__ = "2026.11.26-97239d55"
+__build__ = "2026.11.30-a80e8088"
 import html
 import json
 import re

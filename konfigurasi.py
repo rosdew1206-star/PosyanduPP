@@ -7,7 +7,7 @@ Variable tidak terlihat oleh pengunjung repo publik, hanya oleh pemilik repo.
 
 from __future__ import annotations
 
-__build__ = "2026.11.26-97239d55"
+__build__ = "2026.11.30-a80e8088"
 import json
 import re
 from pathlib import Path
