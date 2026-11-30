@@ -3,7 +3,7 @@
 // lalu menjalankan window.studioRobot() (logika otomasi ada di aplikasi itu sendiri).
 //
 // Variabel lingkungan:
-//   SITUS_URL       alamat situs (bawaan: https://rosdew1206.workers.dev/)
+//   SITUS_URL       alamat situs (bawaan: https://posyandupp.rosdew1206.workers.dev/)
 //   ROBOT_EMAIL     email akun robot di Supabase
 //   ROBOT_PASSWORD  kata sandi akun robot
 //   ROBOT_TIRUAN=1  uji lokal dengan dev/server_uji.py (tanpa login)
@@ -11,8 +11,8 @@
 
 import { chromium } from "playwright-core";
 
-const BUILD = "2026.11.24-eac7c33b";
-const SITUS = process.env.SITUS_URL || "https://rosdew1206.workers.dev/";
+const BUILD = "2026.11.30-a80e8088";
+const SITUS = process.env.SITUS_URL || "https://posyandupp.rosdew1206.workers.dev/";
 const TIRUAN = process.env.ROBOT_TIRUAN === "1";
 const email = process.env.ROBOT_EMAIL || "";
 const sandi = process.env.ROBOT_PASSWORD || "";
@@ -24,7 +24,11 @@ if (!TIRUAN && (!email || !sandi)) {
 
 // CHROME_CHANNEL="bawaan": Chromium bawaan Playwright (server tanpa Google Chrome, mis. ARM)
 const kanal = process.env.CHROME_CHANNEL || "chrome";
-const browser = await chromium.launch({ ...(kanal === "bawaan" ? {} : { channel: kanal }), headless: true });
+// ROBOT_HOST_LOKAL=1 (robot di server sendiri): domain situs diarahkan ke 127.0.0.1, sehingga robot masuk dari
+// server ini sendiri. nginx hanya menerima login kata sandi dari alamat server, bukan dari internet.
+const argLokal = process.env.ROBOT_HOST_LOKAL === "1" && /^https:\/\/[a-z0-9.-]+(:\d+)?\//i.test(SITUS)
+  ? [`--host-resolver-rules=MAP ${new URL(SITUS).hostname} 127.0.0.1`] : [];
+const browser = await chromium.launch({ ...(kanal === "bawaan" ? {} : { channel: kanal }), headless: true, args: argLokal });
 let kode = 1;
 // Repo publik: catatan Actions bisa dilihat siapa saja, jadi judul konten dan galat halaman tidak dicetak.
 // Catatan lengkap tersimpan di aplikasi (halaman Otomasi). ROBOT_RINCI=1 untuk mencetak semuanya.
