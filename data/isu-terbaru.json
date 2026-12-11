@@ -1,6 +1,6 @@
 {
- "dibuat": "2026-12-11T05:22+07:00",
- "keterangan": "Indonesia (Bahasa Indonesia) · 24 jam terakhir · 11 Dec 2026 05:22 WIB · 3 tema",
+ "dibuat": "2026-12-11T07:15+07:00",
+ "keterangan": "Indonesia (Bahasa Indonesia) · 24 jam terakhir · 11 Dec 2026 07:15 WIB · 3 tema",
  "tema": [
   "kesehatan lansia",
   "kesehatan anak",
@@ -12,7 +12,7 @@
    "tema": "kesehatan lansia",
    "peringkat": 1,
    "label": "Semangat · Belajar · Langsa · Bukti",
-   "skor": 14.1,
+   "skor": 14.0,
    "ringkasan": "Isu ini dibahas dalam 5 berita dari 5 sumber pada 10 Dec 2026. Inti pemberitaan: “430 Lansia Kota Langsa Diwisuda, Bukti Semangat Belajar Tak Kenal Usia”. Topik yang sering muncul: semangat, langsa, bukti, belajar, diwisuda.",
    "judul_utama": "430 Lansia Kota Langsa Diwisuda, Bukti Semangat Belajar Tak Kenal Usia",
    "kata_kunci": [
@@ -73,12 +73,6 @@
    "artikel": [
     {
      "jenis": "sumber",
-     "media": "RRI.co.id",
-     "judul": "Diikuti 430 Peserta, Wisuda Sekolah Lansia Kota Langsa Jadi Bukti Semangat Belajar",
-     "url": "https://rri.co.id/lhokseumawe/asta-cita/2970812/diikuti-430-peserta-wisuda-sekolah-lansia-kota-langsa-jadi-bukti-semangat-belajar"
-    },
-    {
-     "jenis": "sumber",
      "media": "Ketik",
      "judul": "430 Lansia Kota Langsa Diwisuda, Bukti Semangat Belajar Tak Kenal Usia",
      "url": "https://ketik.com/amp/430-lansia-kota-langsa-diwisuda-bukti-semangat-belajar-tak-kenal-usia"
@@ -90,10 +84,16 @@
      "url": "https://detikperistiwa.co.id/430-lansia-di-langsa-diwisuda-bukti-usia-senja-tetap-semangat-sehat-dan-bahagia/"
     },
     {
+     "jenis": "sumber",
+     "media": "halaman7.com",
+     "judul": "430 Lansia di Langsa Diwisuda",
+     "url": "https://halaman7.com/2026/12/430-lansia-di-langsa-diwisuda/"
+    },
+    {
      "jenis": "terkait",
      "media": "satupena.co.id -",
-     "judul": "Kodam IM Kerahkan Alat Berat Tangani Longsor di Burni Bius Aceh Tengah",
-     "url": "https://satupena.co.id/kodam-im-kerahkan-alat-berat-tangani-longsor-di-burni-bius-aceh-tengah/"
+     "judul": "Dukung Semangat Hidup Sehat, Polres Lampung Utara Lepas Ekspedisi Sepeda Federalis Kotabumi 1.000 KM Lampung–Palembang",
+     "url": "https://satupena.co.id/dukung-semangat-hidup-sehat-polres-lampung-utara-lepas-ekspedisi-sepeda-federalis-kotabumi-1-000-km-lampung-palembang/"
     }
    ]
   },
@@ -102,7 +102,7 @@
    "tema": "kesehatan lansia",
    "peringkat": 2,
    "label": "Gelar · Posyandu · Tingkatkan · Monitoring",
-   "skor": 10.0,
+   "skor": 9.9,
    "ringkasan": "Isu ini dibahas dalam 4 berita dari 3 sumber pada 10 Dec 2026. Inti pemberitaan: “Tingkatkan Kualitas Hidup Lansia, Posyandu RW 12 Gelar Monitoring Kesehatan dan Pemeriksaan Rutin”. Topik yang sering muncul: posyandu, tingkatkan, gelar, monitoring, balita.",
    "judul_utama": "Tingkatkan Kualitas Hidup Lansia, Posyandu RW 12 Gelar Monitoring Kesehatan dan Pemeriksaan Rutin",
    "kata_kunci": [
@@ -153,6 +153,12 @@
     }
    ],
    "artikel": [
+    {
+     "jenis": "sumber",
+     "media": "DKI Jakarta",
+     "judul": "Tingkatkan Kualitas Hidup Lansia, Posyandu RW 12 Gelar Monitoring Kesehatan dan Pemeriksaan Rutin",
+     "url": "https://utara.jakarta.go.id/berita/22785-tingkatkan-kualitas-hidup-lansia-posyandu-rw-12-gelar-monitoring-kesehatan-dan-pemeriksaan-rutin"
+    },
     {
      "jenis": "sumber",
      "media": "Banten Ekspres",
@@ -251,7 +257,7 @@
    "tema": "kesehatan lansia",
    "peringkat": 4,
    "label": "Sambut · Natal · GBI · Matawai",
-   "skor": 6.6,
+   "skor": 6.5,
    "ringkasan": "Isu ini dibahas dalam 2 berita dari 2 sumber pada 10 Dec 2026. Inti pemberitaan: “Sambut Natal 2026, GBI Matawai dan Klinik Sumba Medika Layani Warga Gratis”. Topik yang sering muncul: gbi, matawai, klinik, sumba, medika.",
    "judul_utama": "Sambut Natal 2026, GBI Matawai dan Klinik Sumba Medika Layani Warga Gratis",
    "kata_kunci": [
@@ -283,49 +289,11 @@
    ]
   },
   {
-   "id": "4f265a032a2b",
-   "tema": "kesehatan lansia",
-   "peringkat": 5,
-   "label": "Risiko · Demensia · Kesulitan · Mendapatkan",
-   "skor": 6.5,
-   "ringkasan": "Isu ini dibahas dalam 2 berita dari 2 sumber pada 10 Dec 2026. Inti pemberitaan: “Kesulitan Mendapatkan Makanan Bergizi Dikaitkan dengan Risiko Demensia pada Lansia”. Topik yang sering muncul: demensia, risiko, kesulitan, mendapatkan, makanan.",
-   "judul_utama": "Kesulitan Mendapatkan Makanan Bergizi Dikaitkan dengan Risiko Demensia pada Lansia",
-   "kata_kunci": [
-    "demensia",
-    "risiko",
-    "kesulitan",
-    "mendapatkan",
-    "makanan",
-    "bergizi"
-   ],
-   "sorotan": [
-    "Penelitian: Kerawanan pangan tingkatkan risiko demensia lansia (ANTARA News)"
-   ],
-   "sumber": [
-    {
-     "judul": "Kesulitan Mendapatkan Makanan Bergizi Dikaitkan dengan Risiko Demensia pada Lansia",
-     "tautan": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOYmJXMUM2T1pTTUpKQ3A0UTFhWWI3OENuVHU1SFZXQ1FobFpmQlpVcGJfR05uSXU3WExrcC1EUHVsY05wNm1QekNPSnNEUFhCMVRyb2tYV2dmckhCbUgydzBoZjE1Wnd1YXhTc2VIYmdlbUk0Q0pKQU5sQXpCNVZWR0ZGSGZ2ZEV0UXEwQlA1a2N1Ull0T1E5YkZJUUt0UUNGN1ZaV21EUmhOaFNYbk9VbkJyemNSdGcyQUNWc1E0Y1BGTkVHVUJCMlNVeEpDQkNHYVpJZGxFOFlGaG_SAeABQVVfeXFMTnBZTXMxUzc4UjY3MVc4aUI4WXdBRGFzcndaVHRyOXdVR0RzdjllRXlvNjZ1WGpINFNWV25pVDVNcEFwcWxITGFuVy1Kb1AzMGZfN0pFTWFoeDB1bUdiMzJtblRRWmxDdU1ZRHVCU2VVak1ISnhUXzNXRUlPTkFDNjFYZ2V5MWwzU0tqNFpDdldQS0hqc3NpVmYzU2hMWXZqb1ZPQWVCWmhuemk3Y1c1ZV9yc0VOMmtuSkFsSGs2U1g4bjY1eXR2bmpIaDRScW4zTVU4NWZtemsxbGVnR1FkWkE?oc=5",
-     "media": "Manado Post",
-     "platform": "Google News",
-     "terbit": "2026-12-10T21:42+07:00",
-     "cuplikan": ""
-    },
-    {
-     "judul": "Penelitian: Kerawanan pangan tingkatkan risiko demensia lansia",
-     "tautan": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQURQOEVEUm43bUg4ZVQ4NzhWRm5HS0ZFbW82blBJTEV5alY2X0d5NnNXcWcxVHZoQlZCX0pkSWVFamVFeDY5UEdUaXNTN1FmQ1dEVmYxdDdXSEtWcE81b2xvRkJJdkhGeE1nY2wwcEhKNFZneVdDeDhyZURlZkdfZ3RWb2s4MGZ3NUVnQ0JXdENwS1hsWUJqa2JjVzc3cElQc011SV9HSHTSAagBQVVfeXFMTkFEUDhFRFJuN21IOGVUODc4VkZuR0tGRW1vNm5QSUxFeWpWNl9HeTZzV3FnMVR2aEJWQl9KZEllRWplRXg2OVBHVGlzUzdRZkNXRFZmMXQ3V0hLVnBPNW9sb0ZCSXZIRnhNZ2NsMHBISjRWZ3lXQ3g4cmVEZWZHX2d0Vm9rODBmdzVFZ0NCV3RDcEtYbFlCamtiY1c3N3BJUHNNdUlfR0h0?oc=5",
-     "media": "ANTARA News",
-     "platform": "Google News",
-     "terbit": "2026-12-10T16:17+07:00",
-     "cuplikan": ""
-    }
-   ]
-  },
-  {
    "id": "b9c196b7b1fb",
    "tema": "kesehatan lansia",
-   "peringkat": 6,
+   "peringkat": 5,
    "label": "Fadhil · Arief · Jambi · Kerukunan",
-   "skor": 6.3,
+   "skor": 6.2,
    "ringkasan": "Isu ini dibahas dalam 2 berita dari 2 sumber pada 10 Dec 2026. Inti pemberitaan: “Natal Lansia di Muara Tembesi Penuh Sukacita, Fadhil Arief Sampaikan Pesan Kerukunan di HKBP Muara Tembesi - Kabar Jambi Kito”. Topik yang sering muncul: jambi, fadhil, arief, kerukunan, natal.",
    "judul_utama": "Natal Lansia di Muara Tembesi Penuh Sukacita, Fadhil Arief Sampaikan Pesan Kerukunan di HKBP Muara Tembesi - Kabar Jambi Kito",
    "kata_kunci": [
@@ -361,9 +329,9 @@
   {
    "id": "1dbabf7eb369",
    "tema": "kesehatan lansia",
-   "peringkat": 7,
+   "peringkat": 6,
    "label": "Mobile · JKN · BPJS · Poin",
-   "skor": 6.1,
+   "skor": 6.0,
    "ringkasan": "Isu ini dibahas dalam 2 berita dari 2 sumber pada 10 Dec 2026. Inti pemberitaan: “BPJS Kesehatan Perluas Poin Mobile JKN di Tengah Kendala Lansia”. Topik yang sering muncul: mobile, jkn, bpjs, poin, tengah.",
    "judul_utama": "BPJS Kesehatan Perluas Poin Mobile JKN di Tengah Kendala Lansia",
    "kata_kunci": [
@@ -399,9 +367,9 @@
   {
    "id": "59bc5921f303",
    "tema": "kesehatan lansia",
-   "peringkat": 8,
+   "peringkat": 7,
    "label": "Makassar · Wisuda · Sekolah",
-   "skor": 6.1,
+   "skor": 6.0,
    "ringkasan": "Isu ini dibahas dalam 2 berita dari 2 sumber pada 10 Dec 2026. Inti pemberitaan: “Sekolah Lansia Makassar Wisuda 419 Peserta, Alumni Capai 785 Orang”. Topik yang sering muncul: makassar, wisuda, sekolah, alumni, capai.",
    "judul_utama": "Sekolah Lansia Makassar Wisuda 419 Peserta, Alumni Capai 785 Orang",
    "kata_kunci": [
@@ -435,29 +403,57 @@
    ]
   },
   {
-   "id": "67c130191a1a",
+   "id": "a35e400a62c7",
    "tema": "kesehatan lansia",
-   "peringkat": 9,
-   "label": "Hany · Seviatry · Ajak",
-   "skor": 4.2,
-   "ringkasan": "Isu ini dibahas dalam 1 berita dari 1 sumber pada 10 Dec 2026. Inti pemberitaan: “Hany Seviatry Ajak Lansia di Kota Cilegon untuk Bahagia dan Tetap Produktif”. Topik yang sering muncul: hany, seviatry, ajak, cilegon, bahagia.",
-   "judul_utama": "Hany Seviatry Ajak Lansia di Kota Cilegon untuk Bahagia dan Tetap Produktif",
+   "peringkat": 8,
+   "label": "Australia · Terjebak · Rumah",
+   "skor": 4.4,
+   "ringkasan": "Isu ini dibahas dalam 1 berita dari 1 sumber pada 10 Dec 2026. Inti pemberitaan: “3.894 Lansia Australia Terjebak di Rumah Sakit! Krisis Kesehatan Memburuk, Dokter Peringatkan Kondisi Bisa Jauh Lebih Parah”. Topik yang sering muncul: australia, terjebak, rumah, sakit, krisis.",
+   "judul_utama": "3.894 Lansia Australia Terjebak di Rumah Sakit! Krisis Kesehatan Memburuk, Dokter Peringatkan Kondisi Bisa Jauh Lebih Parah",
    "kata_kunci": [
-    "hany",
-    "seviatry",
-    "ajak",
-    "cilegon",
-    "bahagia",
-    "produktif"
+    "australia",
+    "terjebak",
+    "rumah",
+    "sakit",
+    "krisis",
+    "memburuk"
    ],
    "sorotan": [],
    "sumber": [
     {
-     "judul": "Hany Seviatry Ajak Lansia di Kota Cilegon untuk Bahagia dan Tetap Produktif",
-     "tautan": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQUTh0TkxOcUlUUEVDSkduNmNjb3dEYWlERHhQOEc1ejJQREdCZkw3OGRPWTZqRjRJLW9jVEZRdFV5MzRNY2dPc1dKV19QUGhnLTFGWDZ2NXZxbXBiWDlQbXg1Tm55RGJmV3pUX2M2ZEEtcUY5VHJYU3JhNWF3M21BRk95dFVGbUFJRGcyMkdUSkdVVy14bzZiNWdxMThQeklESHhxTldVNE5RRGdJZy1qRUpKU1VYZENDMkRjbkh3UG9mUl9VSTFwUTZrYw?oc=5",
-     "media": "Berita Cilegon",
+     "judul": "3.894 Lansia Australia Terjebak di Rumah Sakit! Krisis Kesehatan Memburuk, Dokter Peringatkan Kondisi Bisa Jauh Lebih Parah",
+     "tautan": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcGF0UmszOVY2Q0RuR3g4amI0QUphOU1USV85WnBMSTlCckhmUzJPcUdNQTgtX1lnTGl3eDlLTXdzOTl4cHRiWVM1cExYanItXzhmTnU2cHJNS29Id2NSUUNLdTlMVTNEM05tS3BvVWl3T1JoOEZJRzVxZUxCemF1RkVmUFRoeXJwTFFrUnJmNE9TMEhWUUNuT1NQRzdMb2FU?oc=5",
+     "media": "Gakorpan News",
      "platform": "Google News",
-     "terbit": "2026-12-11T01:28+07:00",
+     "terbit": "2026-12-11T06:06+07:00",
+     "cuplikan": ""
+    }
+   ]
+  },
+  {
+   "id": "ef0bd69612c3",
+   "tema": "kesehatan lansia",
+   "peringkat": 9,
+   "label": "Stigma · Diskriminasi · Hambat",
+   "skor": 4.3,
+   "ringkasan": "Isu ini dibahas dalam 1 berita dari 1 sumber pada 10 Dec 2026. Inti pemberitaan: “Stigma dan Diskriminasi Hambat ODHA Akses Layanan Kesehatan di Maluku”. Topik yang sering muncul: stigma, diskriminasi, hambat, odha, maluku.",
+   "judul_utama": "Stigma dan Diskriminasi Hambat ODHA Akses Layanan Kesehatan di Maluku",
+   "kata_kunci": [
+    "stigma",
+    "diskriminasi",
+    "hambat",
+    "odha",
+    "maluku",
+    "akses"
+   ],
+   "sorotan": [],
+   "sumber": [
+    {
+     "judul": "Stigma dan Diskriminasi Hambat ODHA Akses Layanan Kesehatan di Maluku",
+     "tautan": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRmoxQno0UG1RVDlYTTNBNHlBMzJrNmxQV2ljUkdDa2pfNXVOWjJxSndJMnk3MFozS3J5STFQclFza3lwU0wtYi1yZDlrNzVHUTNDbVNJWjExaGVBaUt6bTh2d0ZNNnVvdzlReW1GM3lzTkQycFRUX0V2X20zRk00X1pyUkxBdUR2Z2h1TE5BNjl2akRvV0FWcldrbXNKaUVoRnhWeXVYZFhjSDZwLVpaTQ?oc=5",
+     "media": "RRI.co.id",
+     "platform": "Google News",
+     "terbit": "2026-12-11T05:13+07:00",
      "cuplikan": ""
     }
    ]
@@ -467,7 +463,7 @@
    "tema": "kesehatan anak",
    "peringkat": 1,
    "label": "Paket · Gizi · PLN · Gresik",
-   "skor": 13.9,
+   "skor": 13.8,
    "ringkasan": "Isu ini dibahas dalam 5 berita dari 5 sumber pada 10 Dec 2026. Inti pemberitaan: “PLN UP3 Gresik Salurkan Paket Gizi untuk Anak Stunting di Betoyoguci”. Topik yang sering muncul: pln, gresik, gizi, paket, up3.",
    "judul_utama": "PLN UP3 Gresik Salurkan Paket Gizi untuk Anak Stunting di Betoyoguci",
    "kata_kunci": [
@@ -563,7 +559,7 @@
    "tema": "kesehatan anak",
    "peringkat": 2,
    "label": "Dampingi · Posyandu · Babinsa · Balita",
-   "skor": 9.1,
+   "skor": 9.0,
    "ringkasan": "Isu ini dibahas dalam 3 berita dari 3 sumber pada 10 Dec 2026. Inti pemberitaan: “Babinsa Larangan Dampingi Posyandu ILP, 35 Balita Di Pamekasan Diperiksa”. Topik yang sering muncul: babinsa, dampingi, posyandu, balita, raas.",
    "judul_utama": "Babinsa Larangan Dampingi Posyandu ILP, 35 Balita Di Pamekasan Diperiksa",
    "kata_kunci": [
@@ -630,7 +626,7 @@
    "tema": "kesehatan anak",
    "peringkat": 3,
    "label": "Warga · Curug · Paramount · Festival",
-   "skor": 9.0,
+   "skor": 8.9,
    "ringkasan": "Isu ini dibahas dalam 3 berita dari 3 sumber pada 10 Dec 2026. Inti pemberitaan: “Dukung Penurunan Stunting dan BIAS, Paramount Festival Kesehatan 2026 Layani Ribuan Warga Curug”. Topik yang sering muncul: paramount, curug, warga, festival, ribuan.",
    "judul_utama": "Dukung Penurunan Stunting dan BIAS, Paramount Festival Kesehatan 2026 Layani Ribuan Warga Curug",
    "kata_kunci": [
@@ -686,97 +682,161 @@
     },
     {
      "jenis": "terkait",
-     "media": "Pemerintah Kabupaten Batang",
-     "judul": "Bukan Hanya Air Terjun, Durian Lokal Disiapkan Jadi Magnet Wisata Curug Gombong",
-     "url": "https://berita.batangkab.go.id/detail/16479/bukan-hanya-air-terjun-durian-lokal-disiapkan-jadi-magnet-wisata-curug-gombong"
-    },
-    {
-     "jenis": "terkait",
      "media": "Semartara.news",
      "judul": "Dari Data Bansos hingga Banjir, Abraham Garuda Laksono Dengarkan Keluhan Warga",
      "url": "https://semartara.news/dari-data-bansos-hingga-banjir-abraham-garuda-laksono-dengarkan-keluhan-warga/"
+    },
+    {
+     "jenis": "terkait",
+     "media": "liputan4.com",
+     "judul": "Berkat Upaya Fahrizal Azmi, Jalan Lingkungan Pasirandu Kadu Curug Kini Dihotmix, Warga Sampaikan Apresiasi",
+     "url": "https://liputan4.com/apresiasi-warga/"
     }
    ]
   },
   {
-   "id": "64face02693e",
+   "id": "2846d389fd4f",
    "tema": "kesehatan anak",
    "peringkat": 4,
-   "label": "Tumbuh · Kembang · Balita · Optimalkan",
-   "skor": 9.0,
-   "ringkasan": "Isu ini dibahas dalam 3 berita dari 3 sumber pada 10 Dec 2026. Inti pemberitaan: “Puskesmas Rajabasa Indah Laksanakan Kelas Balita,Dorong Tumbuh Kembang Anak Yang Sehat Dan Optimal”. Topik yang sering muncul: tumbuh, kembang, balita, optimalkan, manfaat.",
-   "judul_utama": "Puskesmas Rajabasa Indah Laksanakan Kelas Balita,Dorong Tumbuh Kembang Anak Yang Sehat Dan Optimal",
+   "label": "Orang · Tua · Rustam · Imunisasi",
+   "skor": 8.8,
+   "ringkasan": "Isu ini dibahas dalam 3 berita dari 3 sumber pada 10 Dec 2026. Inti pemberitaan: “Rustam Minta Orang Tua Lengkapi Imunisasi Anak, Cegah Ancaman Penyakit Berbahaya”. Topik yang sering muncul: orang, tua, rustam, imunisasi, lengkapi.",
+   "judul_utama": "Rustam Minta Orang Tua Lengkapi Imunisasi Anak, Cegah Ancaman Penyakit Berbahaya",
    "kata_kunci": [
-    "tumbuh",
-    "kembang",
-    "balita",
-    "optimalkan",
-    "manfaat",
-    "buah"
+    "orang",
+    "tua",
+    "rustam",
+    "imunisasi",
+    "lengkapi",
+    "ancaman"
    ],
    "sorotan": [
-    "Pantau Tumbuh Kembang Anak, Posyandu Balita RW 04 Optimalkan Pelayanan Kesehatan dan Pencegahan Stunting (DKI Jakarta)",
-    "Manfaat Buah Kurma untuk Mendukung Tumbuh Kembang Anak (RRI.co.id)"
+    "Evaluasi Capaian Imunisasi, Rustam Ajak Orang Tua Berperan Aktif (Pemerintah Kota Tanjungpinang)",
+    "Jangan Tunggu Gigi Anak Berlubang, Ini yang Harus Dilakukan Orang Tua (harian fajar)"
    ],
    "sumber": [
     {
-     "judul": "Pantau Tumbuh Kembang Anak, Posyandu Balita RW 04 Optimalkan Pelayanan Kesehatan dan Pencegahan Stunting",
-     "tautan": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNcXpWTDEtOWVDWU9MUHRWMlpueUVZOXRGVFFlbnZrcWlWNEdaZU5YMVBzbHZlMFFsM3IzNDlVUUt3YzBPLUJFZzBBVDlPak90Q0VVTGdsd0xzdWFYZnZqTE5PRUcwY05EZ25HeHhkc20wOTdwZzBBMmtrX1BIVWtqNERIX3BaZzNCY3BPczNyODZmSDZIejR4X0hpMmZtM01hd2xSOGtvc2liZkxGcHZwZ2cxa3ZoSHdQak1XMkhfVTU2bjgxMGFjRDNEMEI5NlJGTUNOakV2NjRMMlJf?oc=5",
-     "media": "DKI Jakarta",
+     "judul": "Rustam Minta Orang Tua Lengkapi Imunisasi Anak, Cegah Ancaman Penyakit Berbahaya",
+     "tautan": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTGNyamduOUtoc2N5UlpydWpSWGN1WExRcFFFbXhEeWhwY0ZJdTdzZlVOSEk1VXNDLXJEdmZDQjlvM2pTTEozdEJLSU5jOGk2RWNDcVRjZXFhaUVManB0bWphdFlUTk1NeDNLaEM4bUZhQ1RWX0pHWEJmX2lFdW5YUmxKWXlFY0Rvci1CQ1A0bGZlbEFsOWJ4eUVBaThOeVhNb21tMm5n?oc=5",
+     "media": "Suluh Kepri",
      "platform": "Google News",
-     "terbit": "2026-12-10T21:34+07:00",
+     "terbit": "2026-12-10T19:24+07:00",
      "cuplikan": ""
     },
     {
-     "judul": "Manfaat Buah Kurma untuk Mendukung Tumbuh Kembang Anak",
-     "tautan": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOaHNabDdTNUxpYzlYSThjLUM0aG9iblU1UVpPZTJ1NUNYaWNmSG1DSkNKUXZhQk5UR2phQmRDN0NOdTQ1ZGo3YUZTQTVNRll2LVk2OV9EUzJTSDI3R1dTY2pkLVlYby1DNzVjTndQbk1UNGdGb2lwZWxzZTVlUWZ0dVFRV0t1T2cwakFxcnZ3RUsyUlBDTkloRm9SeExvOGs3?oc=5",
-     "media": "RRI.co.id",
+     "judul": "Evaluasi Capaian Imunisasi, Rustam Ajak Orang Tua Berperan Aktif",
+     "tautan": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNX1gtM29BdVpOeWxxcVoxT3lZV2tUTTN6T21zN0M2cV9JNklGbFZIYnI2S1kyal8zYzBpMXZSMFprcE1JbjBkWGJ5LWJRUno2ekpXS2JLMUg0WGVnZV9YNWh3QjdodnpPdDFNR1drbjBZRGotaTBUaThtYlhfMzF1WGtOSl9iOHB0Y1hmYzU4TFZXeWJDdjZiU2RhWWpGS2lNOHFmLUY2V1JQUFh0ZzBJNHRrWmdoQ0dt?oc=5",
+     "media": "Pemerintah Kota Tanjungpinang",
      "platform": "Google News",
-     "terbit": "2026-12-10T16:08+07:00",
+     "terbit": "2026-12-10T18:54+07:00",
      "cuplikan": ""
     },
     {
-     "judul": "Puskesmas Rajabasa Indah Laksanakan Kelas Balita,Dorong Tumbuh Kembang Anak Yang Sehat Dan Optimal",
-     "tautan": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNaTM3WkZfQTVNX2JORUhqeGE5SjBKZGo2N0hreG1HVjlCeHZfVHliUWJXWk5KeENxZF83dk1rRk5Gems4LXRfbV9xUXVrdElGOFEybC1RSktrS29HSV9vQTR0V2RZa09iMk84a0R0bUNJZ19OWm5UdV8xRWliWG5NZUcteFZ4cE5vazFjYjlIamRuT2N0QzI4QlM1NGh0QmRuVEtxaXM1TzFQNk1pam12ekhYUFQ1bHdXZ3RhTFliNjhhdGFaZl9fT3lvc2N0dl9ETFRXOENhcFRCRWZSNEgw?oc=5",
-     "media": "Medinaslampungnews",
+     "judul": "Jangan Tunggu Gigi Anak Berlubang, Ini yang Harus Dilakukan Orang Tua",
+     "tautan": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSEZjV3Z5bDFMZEtvbHlONmNYWW9OTkUyQVNGakNsdkdhejBQVERDZVF6b0tKcnNwX1dFd3g1bHdkUkxiVWs2ZjYxdmF5YU94aXh5SGRZV2pEQm5UeVRfcnBWY1dJaElUVzlmOWVsdW40Q3NWUUpVbThkaExQR3hnSEJrRTJZMnBudkZzUlNub0JpbkNKelNFem5PZ25rclFuMTVNdlFKbDlBYVU?oc=5",
+     "media": "harian fajar",
      "platform": "Google News",
-     "terbit": "2026-12-10T16:03+07:00",
+     "terbit": "2026-12-10T14:02+07:00",
      "cuplikan": ""
     }
    ],
    "artikel": [
     {
-     "jenis": "sumber",
-     "media": "RRI.co.id",
-     "judul": "Manfaat Buah Kurma untuk Mendukung Tumbuh Kembang Anak",
-     "url": "https://rri.co.id/meulaboh/kesehatan/2969843/manfaat-buah-kurma-untuk-mendukung-tumbuh-kembang-anak"
-    },
-    {
-     "jenis": "sumber",
-     "media": "Medinaslampungnews",
-     "judul": "Puskesmas Rajabasa Indah Laksanakan Kelas Balita,Dorong Tumbuh Kembang Anak Yang Sehat Dan Optimal",
-     "url": "https://www.medinaslampungnews.co.id/2026/12/10/puskesmas-rajabasa-indah-laksanakan-kelas-balitadorong-tumbuh-kembang-anak-yang-sehat-dan-optimal/"
+     "jenis": "terkait",
+     "media": "Kementerian Sekretariat Negara",
+     "judul": "Presiden Prabowo Hadiri Wisuda 438 Sarjana UKRI, Apresiasi Perjuangan Orang Tua",
+     "url": "https://www.setneg.go.id/baca/index/presiden_prabowo_hadiri_wisuda_438_sarjana_ukri_apresiasi_perjuangan_orang_tua"
     },
     {
      "jenis": "terkait",
-     "media": "Pemerintah Kota Yogyakarta",
-     "judul": "Wali Kota Hasto Tekankan Pentingnya Pengasuhan dan Pemenuhan Gizi Sejak Dini",
-     "url": "https://warta.jogjakota.go.id/detail/index/53833"
+     "media": "Kefamenanu News",
+     "judul": "Pokja Bunda PAUD TTU Edukasi Orang Tua tentang Pentingnya Nutrisi Bagi Anak Usia Dini",
+     "url": "https://lpplrspdttu-tvbiinmaffo.ttukab.go.id/umum/pokja-bunda-paud-ttu-edukasi-orang-tua-tentang-pentingnya-nutrisi-bagi-anak-usia-dini/"
+    }
+   ]
+  },
+  {
+   "id": "fbce9377f909",
+   "tema": "kesehatan anak",
+   "peringkat": 5,
+   "label": "Tanda · Bahaya · Bayi · Sulit",
+   "skor": 7.0,
+   "ringkasan": "Isu ini dibahas dalam 2 berita dari 2 sumber antara 10 Dec 2026 dan 11 Dec 2026. Inti pemberitaan: “4 Tanda Bahaya pada Bayi Baru Lahir, Termasuk Sulit Dibangunkan”. Topik yang sering muncul: tanda, bahaya, bayi, sulit, dibangunkan.",
+   "judul_utama": "4 Tanda Bahaya pada Bayi Baru Lahir, Termasuk Sulit Dibangunkan",
+   "kata_kunci": [
+    "tanda",
+    "bahaya",
+    "bayi",
+    "sulit",
+    "dibangunkan",
+    "lahir"
+   ],
+   "sorotan": [
+    "Kenali Tanda Bahaya untuk Cegah Kematian Bayi (Kompas.id)"
+   ],
+   "sumber": [
+    {
+     "judul": "4 Tanda Bahaya pada Bayi Baru Lahir, Termasuk Sulit Dibangunkan",
+     "tautan": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWXJUd0l2ODYtZVFmX3NnLUxKQ1pTWFZ6NGFjbFlvWEUxTUdOQlkxZWl6WUt0X0Ezb0p3SF9meHJPekxabGFrcUE5cjBEcnRLR21wcjRLemlmV2k4NWJLalpRN1A2SF9FVWNNREtkSnVjRTFlU0hCSE95dXdPZmcyZlhjRGlTR2lidzVkeHlGV1ZnN3V3T290cGNaTmlpQVFyWmVnSkJOcDZqajdyT29JTlNXd0JwX2hXZC1z0gGoAUFVX3lxTE1vckNfcTNXbzVSMVpiSjVZcG13WlNCYWJ5ZFN2RjhtbmFROXJSVndFMVRFbFRMN1VuTkxIM3ZGQzU3WmxoVnVaZHIxUG02TGsxbUdvMWRHNkRKN0M2NDNvazYtQm5rTmloYnZJMDlHTzNvbWFJWnAzZ0ZxMEVJLXg4cy00Z2g5X21zblpkLVFvOW1tNkloRWFqVEdNRkVlMXE4UW5kTzlkUA?oc=5",
+     "media": "Liputan6.com",
+     "platform": "Google News",
+     "terbit": "2026-12-11T07:00+07:00",
+     "cuplikan": ""
     },
     {
-     "jenis": "terkait",
-     "media": "Info Publik Solok",
-     "judul": "Bunda PAUD Kota Solok Dorong Guru Terapkan Pendidikan Anak Usia Dini Holistik Integratif",
-     "url": "https://infopublik.solokkota.go.id/berita/detail/bunda-paud-kota-solok-dorong-guru-terapkan-pendidikan-anak-usia-dini-holistik-integratif"
+     "judul": "Kenali Tanda Bahaya untuk Cegah Kematian Bayi",
+     "tautan": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE54a3hDcXlHeUx1NUxiTlJ4SHdXZlhLSWc0cFFydkRCRW12OXdMTWZmSzZlc0szWldiUkg0TWVhZ3JCaXBBeUd0aFBuVHhqeGFLT2c?oc=5",
+     "media": "Kompas.id",
+     "platform": "Google News",
+     "terbit": "2026-12-10T19:55+07:00",
+     "cuplikan": ""
+    }
+   ]
+  },
+  {
+   "id": "ef2775c6e2ef",
+   "tema": "kesehatan anak",
+   "peringkat": 6,
+   "label": "Jiwa · Generasi · Emas",
+   "skor": 7.0,
+   "ringkasan": "Isu ini dibahas dalam 2 berita dari 2 sumber pada 10 Dec 2026. Inti pemberitaan: “Festival Riuh Jiwa Remaja,Wabup Mahyunadi Tekankan Pentingnya Kesehatan Mental dan Ruang Aman bagi Generasi Muda”. Topik yang sering muncul: jiwa, generasi, emas, riuh, mahyunadi.",
+   "judul_utama": "Festival Riuh Jiwa Remaja,Wabup Mahyunadi Tekankan Pentingnya Kesehatan Mental dan Ruang Aman bagi Generasi Muda",
+   "kata_kunci": [
+    "jiwa",
+    "generasi",
+    "emas",
+    "riuh",
+    "mahyunadi",
+    "tekankan"
+   ],
+   "sorotan": [
+    "Kesehatan Jiwa sebagai Fondasi Generasi Emas (Katadata.co.id)"
+   ],
+   "sumber": [
+    {
+     "judul": "Kesehatan Jiwa sebagai Fondasi Generasi Emas",
+     "tautan": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVEVaSE8wQ19xNHJreWdsd04zRk9SeDBLdEFVVlY5QjROYmhSeVJaakhoRzJ1S09UeTVTakJXY1IwRGVjWlJEcHdHRl9HRThqOHhlbGdOaGZjemF5bHJBSVdWVVBrNGhxdVREdno3Y0IzRUNsQlJGV2dOVTFxWW0zek0zQkE3aHQtaVhadF90VWZNeEEzdnZ6ZVNCb9IBoAFBVV95cUxOMllBR0kzckJDNVVESmc3YVZFWm5pZUpDLWl3dUVyM1EzX3AtNWxEWVVPMmx1MlZ4RU9qeFY3NUk2SjE3cFBXMHp2REFjaG9HcGpTb0puS0Z6WEU1VGtQbXNIM05LWTc5M2plREUzX3RBc01hc09FTzUybnh0aDd4QU85UGxkZFBQb3ZicmlYMDJ6WnU1VzliOGlEelZnQTdL?oc=5",
+     "media": "Katadata.co.id",
+     "platform": "Google News",
+     "terbit": "2026-12-11T06:45+07:00",
+     "cuplikan": ""
+    },
+    {
+     "judul": "Festival Riuh Jiwa Remaja,Wabup Mahyunadi Tekankan Pentingnya Kesehatan Mental dan Ruang Aman bagi Generasi Muda",
+     "tautan": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOUThsSUtaYVU1aDRDMlZDMHE5Mi1YMWc5ZTUtSTZBWllkSFhtZHVualY5UTFZblVEU1lZcFQyaEdobmVBSHZwOExuS2NKRS1Dc2lTaVRydkYtc0hQNlVHZXlZUUZGVzB5U19jcXlLaWJQT0hKaXRfQlFoQW93aWRYc1A5RllqMDJJbmxqaG10LXJBc1NTTkRQR2l4NGxNVTBxQUVHd0hIWEhEbmQ1clhNSHFfMjVPUnc0VTdXVzRPOXpQQ0NnR0N5aTVzazItRlJoem8tY3YyRW1qN2dkckY2c0Y0Yl9NNkpnbWc?oc=5",
+     "media": "Pemerintah Kabupaten Kutai Timur",
+     "platform": "Google News",
+     "terbit": "2026-12-10T17:10+07:00",
+     "cuplikan": ""
     }
    ]
   },
   {
    "id": "031910657165",
    "tema": "kesehatan anak",
-   "peringkat": 5,
+   "peringkat": 7,
    "label": "Aksi · Peduli · Pemkab · Gelar",
-   "skor": 6.5,
+   "skor": 6.4,
    "ringkasan": "Isu ini dibahas dalam 2 berita dari 2 sumber pada 10 Dec 2026. Inti pemberitaan: “Komunitas Wartawan Grissee Bersama Pemkab Gresik Gelar Aksi Peduli Stunting di Desa Betoyo Guci”. Topik yang sering muncul: pemkab, aksi, peduli, gelar, gresik.",
    "judul_utama": "Komunitas Wartawan Grissee Bersama Pemkab Gresik Gelar Aksi Peduli Stunting di Desa Betoyo Guci",
    "kata_kunci": [
@@ -810,11 +870,49 @@
    ]
   },
   {
+   "id": "05f699146dc6",
+   "tema": "kesehatan anak",
+   "peringkat": 8,
+   "label": "Tumbuh · Kembang · Optimalkan · Manfaat",
+   "skor": 6.4,
+   "ringkasan": "Isu ini dibahas dalam 2 berita dari 2 sumber pada 10 Dec 2026. Inti pemberitaan: “Pantau Tumbuh Kembang Anak, Posyandu Balita RW 04 Optimalkan Pelayanan Kesehatan dan Pencegahan Stunting”. Topik yang sering muncul: tumbuh, kembang, optimalkan, manfaat, buah.",
+   "judul_utama": "Pantau Tumbuh Kembang Anak, Posyandu Balita RW 04 Optimalkan Pelayanan Kesehatan dan Pencegahan Stunting",
+   "kata_kunci": [
+    "tumbuh",
+    "kembang",
+    "optimalkan",
+    "manfaat",
+    "buah",
+    "kurma"
+   ],
+   "sorotan": [
+    "Manfaat Buah Kurma untuk Mendukung Tumbuh Kembang Anak (RRI.co.id)"
+   ],
+   "sumber": [
+    {
+     "judul": "Pantau Tumbuh Kembang Anak, Posyandu Balita RW 04 Optimalkan Pelayanan Kesehatan dan Pencegahan Stunting",
+     "tautan": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNcXpWTDEtOWVDWU9MUHRWMlpueUVZOXRGVFFlbnZrcWlWNEdaZU5YMVBzbHZlMFFsM3IzNDlVUUt3YzBPLUJFZzBBVDlPak90Q0VVTGdsd0xzdWFYZnZqTE5PRUcwY05EZ25HeHhkc20wOTdwZzBBMmtrX1BIVWtqNERIX3BaZzNCY3BPczNyODZmSDZIejR4X0hpMmZtM01hd2xSOGtvc2liZkxGcHZwZ2cxa3ZoSHdQak1XMkhfVTU2bjgxMGFjRDNEMEI5NlJGTUNOakV2NjRMMlJf?oc=5",
+     "media": "DKI Jakarta",
+     "platform": "Google News",
+     "terbit": "2026-12-10T21:34+07:00",
+     "cuplikan": ""
+    },
+    {
+     "judul": "Manfaat Buah Kurma untuk Mendukung Tumbuh Kembang Anak",
+     "tautan": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOaHNabDdTNUxpYzlYSThjLUM0aG9iblU1UVpPZTJ1NUNYaWNmSG1DSkNKUXZhQk5UR2phQmRDN0NOdTQ1ZGo3YUZTQTVNRll2LVk2OV9EUzJTSDI3R1dTY2pkLVlYby1DNzVjTndQbk1UNGdGb2lwZWxzZTVlUWZ0dVFRV0t1T2cwakFxcnZ3RUsyUlBDTkloRm9SeExvOGs3?oc=5",
+     "media": "RRI.co.id",
+     "platform": "Google News",
+     "terbit": "2026-12-10T16:08+07:00",
+     "cuplikan": ""
+    }
+   ]
+  },
+  {
    "id": "62b03c8cecb4",
    "tema": "kesehatan anak",
-   "peringkat": 6,
+   "peringkat": 9,
    "label": "Ibu · Hamil · Stunting · Kehamilan",
-   "skor": 6.5,
+   "skor": 6.4,
    "ringkasan": "Isu ini dibahas dalam 2 berita dari 2 sumber pada 10 Dec 2026. Inti pemberitaan: “Pencegahan Stunting, Fakultas Farmasi UI Gelar Penyuluhan Ibu Hamil”. Topik yang sering muncul: hamil, ibu, stunting, kehamilan, diperhatikan.",
    "judul_utama": "Pencegahan Stunting, Fakultas Farmasi UI Gelar Penyuluhan Ibu Hamil",
    "kata_kunci": [
@@ -848,123 +946,11 @@
    ]
   },
   {
-   "id": "d030fd12ab6d",
-   "tema": "kesehatan anak",
-   "peringkat": 7,
-   "label": "Dampingi · Yatim · Qohhar · Akses",
-   "skor": 6.5,
-   "ringkasan": "Isu ini dibahas dalam 2 berita dari 2 sumber pada 10 Dec 2026. Inti pemberitaan: “Dampingi Anak Yatim Akses Layanan Rumah Sakit”. Topik yang sering muncul: yatim, dampingi, qohhar, akses, yayasan.",
-   "judul_utama": "Dampingi Anak Yatim Akses Layanan Rumah Sakit",
-   "kata_kunci": [
-    "yatim",
-    "dampingi",
-    "qohhar",
-    "akses",
-    "yayasan",
-    "sakit"
-   ],
-   "sorotan": [
-    "Sejak 2023, Yayasan Al-Qohhar Dampingi Kesehatan Anak Yatim (Sonora.co.id)"
-   ],
-   "sumber": [
-    {
-     "judul": "Sejak 2023, Yayasan Al-Qohhar Dampingi Kesehatan Anak Yatim",
-     "tautan": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNcTloeEhmZkxuU3gyNkJ4cXRCMnV4VGR6bGhpX0hxbnZrbjZIMEFoc08xNDdRRDlzUldpcHNKWmZaVWIwdWUzb2VURTJkdUtSNGppSmQ1VW5MYlhwUG9ZR1ZoNWFxVzIzOW9BUjl0VEpsYkw1U0Zya0FSYUpOM3BaTHVRYlduWHhYay1lVU1vYVBjVTJGV1ExakJB?oc=5",
-     "media": "Sonora.co.id",
-     "platform": "Google News",
-     "terbit": "2026-12-10T21:16+07:00",
-     "cuplikan": ""
-    },
-    {
-     "judul": "Dampingi Anak Yatim Akses Layanan Rumah Sakit",
-     "tautan": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVmY5VE4tR192T1JtbWxVeGg2RTJXc2dLN1U2OVB3QzhvVEdaQjREQU1HNEpNSXlqZmRCY1lUOEpabWIzbFRCbDNDa2VXOEVOcl9aNEhQMGFWQlQ5dDg4Q1FJSVJLZE96U0hhVm1KellCUkduTmlETXNzSmF2UERBSWNvQmtOMWgtZHZkYzdCZ0pvTlE?oc=5",
-     "media": "Media Indonesia",
-     "platform": "Google News",
-     "terbit": "2026-12-10T17:08+07:00",
-     "cuplikan": ""
-    }
-   ]
-  },
-  {
-   "id": "7ce70fc03653",
-   "tema": "kesehatan anak",
-   "peringkat": 8,
-   "label": "Peringatkan · Bahaya · ChatGPT · Dokter",
-   "skor": 6.5,
-   "ringkasan": "Isu ini dibahas dalam 2 berita dari 2 sumber pada 10 Dec 2026. Inti pemberitaan: “Dokter Peringatkan Bahaya ChatGPT dalam Nasihat Kesehatan”. Topik yang sering muncul: peringatkan, chatgpt, dokter, bahaya, nasihat.",
-   "judul_utama": "Dokter Peringatkan Bahaya ChatGPT dalam Nasihat Kesehatan",
-   "kata_kunci": [
-    "peringatkan",
-    "chatgpt",
-    "dokter",
-    "bahaya",
-    "nasihat",
-    "mental"
-   ],
-   "sorotan": [],
-   "sumber": [
-    {
-     "judul": "Dokter Peringatkan Bahaya ChatGPT dalam Nasihat Kesehatan",
-     "tautan": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9VbzZXSVJtXzZucFYzM0hCbEhOalM1UW12UmRmMzA4VXBmeDdwaFp0OUNla0dpZkczallDOUJvdWFKakloVmlyMmx3ZUVkZ0Z1SElUbVNSUnZnUnhYeFdMLVZ4TGh4dlpNeXc?oc=5",
-     "media": "Demokratis.co.id",
-     "platform": "Google News",
-     "terbit": "2026-12-10T20:34+07:00",
-     "cuplikan": ""
-    },
-    {
-     "judul": "Dokter Peringatkan Bahaya ChatGPT untuk Kesehatan Mental",
-     "tautan": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9HT2pKX0Vla2xzelJFQ3EwSktKU3hjbl94bzlQdm05akY3Ykw4LVBNc3o0c0pCdlFKUVg2NWtESnVVTWd4VTlpbHZ0d1JoNlMyRkZzS19OUHFrN2cyd1ZQZjRsajdiUlVI?oc=5",
-     "media": "Limapagi",
-     "platform": "Google News",
-     "terbit": "2026-12-10T20:29+07:00",
-     "cuplikan": ""
-    }
-   ]
-  },
-  {
-   "id": "2846d389fd4f",
-   "tema": "kesehatan anak",
-   "peringkat": 9,
-   "label": "Orang · Tua · Rustam · Imunisasi",
-   "skor": 6.4,
-   "ringkasan": "Isu ini dibahas dalam 2 berita dari 2 sumber pada 10 Dec 2026. Inti pemberitaan: “Rustam Minta Orang Tua Lengkapi Imunisasi Anak, Cegah Ancaman Penyakit Berbahaya”. Topik yang sering muncul: rustam, imunisasi, orang, tua, lengkapi.",
-   "judul_utama": "Rustam Minta Orang Tua Lengkapi Imunisasi Anak, Cegah Ancaman Penyakit Berbahaya",
-   "kata_kunci": [
-    "rustam",
-    "imunisasi",
-    "orang",
-    "tua",
-    "lengkapi",
-    "ancaman"
-   ],
-   "sorotan": [
-    "Evaluasi Capaian Imunisasi, Rustam Ajak Orang Tua Berperan Aktif (Pemerintah Kota Tanjungpinang)"
-   ],
-   "sumber": [
-    {
-     "judul": "Rustam Minta Orang Tua Lengkapi Imunisasi Anak, Cegah Ancaman Penyakit Berbahaya",
-     "tautan": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTGNyamduOUtoc2N5UlpydWpSWGN1WExRcFFFbXhEeWhwY0ZJdTdzZlVOSEk1VXNDLXJEdmZDQjlvM2pTTEozdEJLSU5jOGk2RWNDcVRjZXFhaUVManB0bWphdFlUTk1NeDNLaEM4bUZhQ1RWX0pHWEJmX2lFdW5YUmxKWXlFY0Rvci1CQ1A0bGZlbEFsOWJ4eUVBaThOeVhNb21tMm5n?oc=5",
-     "media": "Suluh Kepri",
-     "platform": "Google News",
-     "terbit": "2026-12-10T19:24+07:00",
-     "cuplikan": ""
-    },
-    {
-     "judul": "Evaluasi Capaian Imunisasi, Rustam Ajak Orang Tua Berperan Aktif",
-     "tautan": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNX1gtM29BdVpOeWxxcVoxT3lZV2tUTTN6T21zN0M2cV9JNklGbFZIYnI2S1kyal8zYzBpMXZSMFprcE1JbjBkWGJ5LWJRUno2ekpXS2JLMUg0WGVnZV9YNWh3QjdodnpPdDFNR1drbjBZRGotaTBUaThtYlhfMzF1WGtOSl9iOHB0Y1hmYzU4TFZXeWJDdjZiU2RhWWpGS2lNOHFmLUY2V1JQUFh0ZzBJNHRrWmdoQ0dt?oc=5",
-     "media": "Pemerintah Kota Tanjungpinang",
-     "platform": "Google News",
-     "terbit": "2026-12-10T18:54+07:00",
-     "cuplikan": ""
-    }
-   ]
-  },
-  {
    "id": "934094142e8b",
    "tema": "kesehatan ibu",
    "peringkat": 1,
    "label": "Cegah · Stunting · Hamil · Pojok",
-   "skor": 10.2,
+   "skor": 10.1,
    "ringkasan": "Isu ini dibahas dalam 4 berita dari 3 sumber pada 10 Dec 2026. Inti pemberitaan: “Cegah Stunting Sejak Kehamilan, Pemdes Pojok Blitar Gelar Kelas Ibu Hamil”. Topik yang sering muncul: cegah, stunting, hamil, pojok, blitar.",
    "judul_utama": "Cegah Stunting Sejak Kehamilan, Pemdes Pojok Blitar Gelar Kelas Ibu Hamil",
    "kata_kunci": [
@@ -973,7 +959,7 @@
     "hamil",
     "pojok",
     "blitar",
-    "kelas"
+    "kehamilan"
    ],
    "sorotan": [
     "Cegah Stunting Sejak Kehamilan, Ini yang Perlu Diperhatikan Ibu Hamil (Suara.com)",
@@ -1095,12 +1081,6 @@
      "media": "Lintas Priangan",
      "judul": "Tekan Kematian Bayi dan Balita, Ciamis Raih Penghargaan Tertinggi Tingkat Jawa Barat",
      "url": "https://lintaspriangan.com/priangan-timur/berita-ciamis/kematian-bayi-dan-balita-ciamis-berita-ciamis-101226/"
-    },
-    {
-     "jenis": "terkait",
-     "media": "MediaKompeten",
-     "judul": "Predator Diduga Serang Kandang dan Tewaskan 500 Ayam di Ciamis",
-     "url": "https://www.mediakompeten.co.id/serangan-predator-500-ayam-ciamis"
     }
    ]
   },
@@ -1108,8 +1088,8 @@
    "id": "f7a17e1e852b",
    "tema": "kesehatan ibu",
    "peringkat": 3,
-   "label": "Skrining · Layak · Perluas · Tanjungpinang",
-   "skor": 9.0,
+   "label": "Layak · Hamil · Perluas · Skrining",
+   "skor": 8.9,
    "ringkasan": "Isu ini dibahas dalam 3 berita dari 3 sumber pada 10 Dec 2026. Inti pemberitaan: “Dinkes Tanjungpinang Perluas Skrining Layak Hamil, Rustam: Cegah Risiko Kematian Ibu Sejak Dini”. Topik yang sering muncul: perluas, layak, skrining, tanjungpinang, rustam.",
    "judul_utama": "Dinkes Tanjungpinang Perluas Skrining Layak Hamil, Rustam: Cegah Risiko Kematian Ibu Sejak Dini",
    "kata_kunci": [
@@ -1165,17 +1145,17 @@
     {
      "jenis": "terkait",
      "media": "Koran Jakarta",
-     "judul": "Meningkatan Kesiapsiagaan Bencana Menjelang Nataru di Sumenep",
-     "url": "https://koran-jakarta.com/2026-12-10/meningkatan-kesiapsiagaan-nencana-menjelang-nataru-di-sumenep"
+     "judul": "Mengembangkan Situ Gede Menjadi Kawasan Cadangan Air",
+     "url": "https://koran-jakarta.com/2026-12-10/mengembangkan-situ-gede-menjadi-kawasan-cadangan-air/amp"
     }
    ]
   },
   {
-   "id": "0114666033be",
+   "id": "6a32c0c51bc7",
    "tema": "kesehatan ibu",
    "peringkat": 4,
    "label": "Pemkot · Surabaya · Pemberdayaan · Rentan",
-   "skor": 9.0,
+   "skor": 8.9,
    "ringkasan": "Isu ini dibahas dalam 3 berita dari 3 sumber pada 10 Dec 2026. Inti pemberitaan: “Hari Ibu 2026, Pemkot Surabaya Sasar Perempuan Rentan Lewat Lima Program Pemberdayaan”. Topik yang sering muncul: pemkot, pemberdayaan, rentan, perempuan, surabaya.",
    "judul_utama": "Hari Ibu 2026, Pemkot Surabaya Sasar Perempuan Rentan Lewat Lima Program Pemberdayaan",
    "kata_kunci": [
@@ -1201,8 +1181,8 @@
     },
     {
      "judul": "Hari Ibu 2026, Pemkot Surabaya Sasar Perempuan Rentan Lewat Lima Program Pemberdayaan",
-     "tautan": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVkhoSzZUa1lqUkxhXzlzeWdpaV91VmFLdWxhaXBJYUdvcWVtTVdRZTJjdzdEbTVqejhnejd2cU9PMVVVTzlYSmlnZDBtVktHSWpQZHA0RExGTzhQRk00NWFLeEdZR1Z3SE84emRYMm95aC04eG5Gc0RIZzdxakJWdWUzQ0VtbDdKSi03VzdzWC1XSTJDbFZUTjUtUktpTFQzTkVyNzRLbU16WU9TNnR1N3M4aU5MZHAxTEp5TA?oc=5",
-     "media": "Lentera.co",
+     "tautan": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQOHpfNmc3dWhMVGZXWldYdTVSaFRrVXh0UjdUbDdnZks5aWxrUmpkODM5WWhfZWREZVI1emd1Qlg5YmVkS0RJLWNybmRzUTJUd24wSTgzWWl1QWNhZVhuX1ZHMElFSHhYTXZmVHlhWnFidWpfTzV4eXZhZkozNEdBdm14WWNxbkxhaUNENzc2MWVSRkdhWFNZY2dMbXlLQWZoQWFKdWtReWl1RjhvUFRna045Tk81M2pYc1pkZTY2WTFXTEJV?oc=5",
+     "media": "Lentera Today",
      "platform": "Google News",
      "terbit": "2026-12-10T18:14+07:00",
      "cuplikan": ""
@@ -1225,18 +1205,6 @@
     },
     {
      "jenis": "sumber",
-     "media": "Lentera.co",
-     "judul": "Hari Ibu 2026, Pemkot Surabaya Sasar Perempuan Rentan Lewat Lima Program Pemberdayaan",
-     "url": "https://lentera.co/post/item/242116/Hari-Ibu-2026-Pemkot-Surabaya-Sasar-Perempuan-Rentan-Lewat-Lima-Program-Pemberdayaan"
-    },
-    {
-     "jenis": "sumber",
-     "media": "D-ONENEWS.COM",
-     "judul": "Pemkot Surabaya Sentuh Kelompok Rentan di Peringatan Hari Ibu 2026",
-     "url": "https://d-onenews.com/pemkot-surabaya-sentuh-kelompok-rentan-di-peringatan-hari-ibu-2026/"
-    },
-    {
-     "jenis": "terkait",
      "media": "Lentera Today",
      "judul": "Hari Ibu 2026, Pemkot Surabaya Sasar Perempuan Rentan Lewat Lima Program Pemberdayaan",
      "url": "https://lenteratoday.com/post/item/242120/Hari-Ibu-2026-Pemkot-Surabaya-Sasar-Perempuan-Rentan-Lewat-Lima-Program-Pemberdayaan"
@@ -1250,9 +1218,70 @@
    ]
   },
   {
-   "id": "7fd318a1225d",
+   "id": "5515b291db11",
    "tema": "kesehatan ibu",
    "peringkat": 5,
+   "label": "Kader · Posyandu · Makassar · Insentif",
+   "skor": 8.6,
+   "ringkasan": "Isu ini dibahas dalam 3 berita dari 3 sumber pada 10 Dec 2026. Inti pemberitaan: “Wali Kota Makassar Siapkan Kenaikan Insentif Kader Posyandu Makassar Tahun Depan”. Topik yang sering muncul: makassar, kader, posyandu, insentif, wali.",
+   "judul_utama": "Wali Kota Makassar Siapkan Kenaikan Insentif Kader Posyandu Makassar Tahun Depan",
+   "kata_kunci": [
+    "makassar",
+    "kader",
+    "posyandu",
+    "insentif",
+    "wali",
+    "siapkan"
+   ],
+   "sorotan": [
+    "Pemkot Makassar Bakal Naikkan Insentif Kader Posyandu di 2027 (Herald Sulsel)",
+    "Honor Kader Posyandu Makassar Bakal Naik 2027, Munafri Sebut Perkiraan Waktunya (Menit Indonesia)"
+   ],
+   "sumber": [
+    {
+     "judul": "Wali Kota Makassar Siapkan Kenaikan Insentif Kader Posyandu Makassar Tahun Depan",
+     "tautan": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB6cDNBQkR5SFB4ZU1Jei14dkxfWE1oSjJHT2FvandVeFFpNGhNNVNESFRkeUlhbzZZR3BoSnduXy1CclVmQ182bklQM09IX3F5dmx1MEV3?oc=5",
+     "media": "PPID Makassar",
+     "platform": "Google News",
+     "terbit": "2026-12-10T11:20+07:00",
+     "cuplikan": ""
+    },
+    {
+     "judul": "Pemkot Makassar Bakal Naikkan Insentif Kader Posyandu di 2027",
+     "tautan": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWVVSS0JDTEh4UjZZYzFvN29TRktKNkZHejdxU0pwdjlMWW9pakktd1NoTkZucFZzR09FVEgyeXlRcXEwUF81MV95NUtWZlFWb1ItMXlwSTh3QXEyclc1YnZVcWJkZEN3QkhLSkxBN3RObjVvUEZ3VXZDZHh1TTQzdGFRZzdHSnJEWl83UUV0dkd2YnBIaUdJXzNQeElZU1U?oc=5",
+     "media": "Herald Sulsel",
+     "platform": "Google News",
+     "terbit": "2026-12-10T10:34+07:00",
+     "cuplikan": ""
+    },
+    {
+     "judul": "Honor Kader Posyandu Makassar Bakal Naik 2027, Munafri Sebut Perkiraan Waktunya",
+     "tautan": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeGwxMTlIdG84YW5lTnhSTVI5VTdNUkstMS1ockFTM2l5U3pBTnplVGNleHE2QWgxN25aYkNQQWtPUks0S0NCTlU0emZ5ODR6elFKNkxwSHlWUTNJU3A0X3RCeFdnY2pIRFdxR1JzRXlhR0padGRoazd1Y21qQUNHZHNlakJ4MnFiTmVWak9aTWE0MkgxdDRxNG9vNm00Q2wxTDViU3ZMS3JLWENVQndsT01PSmgwaXUy?oc=5",
+     "media": "Menit Indonesia",
+     "platform": "Google News",
+     "terbit": "2026-12-10T07:41+07:00",
+     "cuplikan": ""
+    }
+   ],
+   "artikel": [
+    {
+     "jenis": "terkait",
+     "media": "Jejakfakta.com",
+     "judul": "Apresiasi Pengabdian Kader Posyandu, Munafri Janjikan Kenaikan Insentif pada 2027",
+     "url": "https://jejakfakta.com/read/15752/apresiasi-pengabdian-kader-posyandu-munafri-janjikan-kenaikan-insentif-pada-2027"
+    },
+    {
+     "jenis": "terkait",
+     "media": "Pedomanrakyat.com",
+     "judul": "Wali Kota Makassar Siapkan Kenaikan Insentif Kader Posyandu Makassar Tahun Depan",
+     "url": "https://pedomanrakyat.com/wali-kota-makassar-siapkan-kenaikan-insentif-kader-posyandu-makassar-tahun-depan/amp/"
+    }
+   ]
+  },
+  {
+   "id": "7fd318a1225d",
+   "tema": "kesehatan ibu",
+   "peringkat": 6,
    "label": "PKK · Gelar · Gratis · Peringati",
    "skor": 8.6,
    "ringkasan": "Isu ini dibahas dalam 3 berita dari 3 sumber pada 10 Dec 2026. Inti pemberitaan: “TP PKK Gelar Layanan Kesehatan Gratis Peringati Hari Ibu”. Topik yang sering muncul: gratis, pkk, peringati, gelar, cek.",
@@ -1293,34 +1322,14 @@
      "terbit": "2026-12-10T09:11+07:00",
      "cuplikan": ""
     }
-   ],
-   "artikel": [
-    {
-     "jenis": "sumber",
-     "media": "Head Topics",
-     "judul": "Hari Ibu ke-98 di Semarang: TP PKK Gelar Cek Kesehatan Gratis dan Skrining HPV",
-     "url": "https://id.headtopics.com/news/hari-ibu-ke-98-di-semarang-tp-pkk-gelar-cek-kesehatan-90607572"
-    },
-    {
-     "jenis": "terkait",
-     "media": "Kompas.com",
-     "judul": "Peringati Hari Ibu Ke-98, TP PKK Gelar Operasi Katarak Gratis di Riau",
-     "url": "https://nasional.kompas.com/read/2026/12/04/09464251/peringati-hari-ibu-ke-98-tp-pkk-gelar-operasi-katarak-gratis-di-riau"
-    },
-    {
-     "jenis": "terkait",
-     "media": "CNBC Indonesia",
-     "judul": "Peringati Hari Ibu, TP PKK Gelar Beragam Kegiatan Sosial di Jateng",
-     "url": "https://www.cnbcindonesia.com/news/20261210104948-4-792842/peringati-hari-ibu-tp-pkk-gelar-beragam-kegiatan-sosial-di-jateng/amp"
-    }
    ]
   },
   {
    "id": "eb4d014b2e52",
    "tema": "kesehatan ibu",
-   "peringkat": 6,
+   "peringkat": 7,
    "label": "Relawan · Peduli · PMT · Barat",
-   "skor": 8.0,
+   "skor": 7.8,
    "ringkasan": "Isu ini dibahas dalam 3 berita dari 2 sumber pada 10 Dec 2026. Inti pemberitaan: “Relawan Peduli Bogor Barat menyalurkan 60 paket PMT untuk ibu hamil dan balita”. Topik yang sering muncul: relawan, peduli, pmt, barat, bogor.",
    "judul_utama": "Relawan Peduli Bogor Barat menyalurkan 60 paket PMT untuk ibu hamil dan balita",
    "kata_kunci": [
@@ -1364,9 +1373,9 @@
   {
    "id": "15b8dff3f9fc",
    "tema": "kesehatan ibu",
-   "peringkat": 7,
+   "peringkat": 8,
    "label": "Kembang · Anak · Tumbuh · Balita",
-   "skor": 6.5,
+   "skor": 6.4,
    "ringkasan": "Isu ini dibahas dalam 2 berita dari 2 sumber pada 10 Dec 2026. Inti pemberitaan: “Puskesmas Rajabasa Indah Laksanakan Kelas Balita,Dorong Tumbuh Kembang Anak Yang Sehat Dan Optimal”. Topik yang sering muncul: tumbuh, kembang, anak, balita, pantau.",
    "judul_utama": "Puskesmas Rajabasa Indah Laksanakan Kelas Balita,Dorong Tumbuh Kembang Anak Yang Sehat Dan Optimal",
    "kata_kunci": [
@@ -1402,18 +1411,18 @@
   {
    "id": "eba846aa880f",
    "tema": "kesehatan ibu",
-   "peringkat": 8,
-   "label": "Pemkot · Surabaya · Sambut · Kanker",
+   "peringkat": 9,
+   "label": "Deteksi · Kanker · Sambut · Pelatihan",
    "skor": 6.3,
-   "ringkasan": "Isu ini dibahas dalam 2 berita dari 2 sumber pada 10 Dec 2026. Inti pemberitaan: “Semarak Sambut Hari Ibu, Pemkot Surabaya Gelar Deteksi Kanker hingga Pelatihan Make-up untuk Pengemudi Ojol”. Topik yang sering muncul: sambut, kanker, pelatihan, deteksi, pemkot.",
+   "ringkasan": "Isu ini dibahas dalam 2 berita dari 2 sumber pada 10 Dec 2026. Inti pemberitaan: “Semarak Sambut Hari Ibu, Pemkot Surabaya Gelar Deteksi Kanker hingga Pelatihan Make-up untuk Pengemudi Ojol”. Topik yang sering muncul: sambut, kanker, pelatihan, deteksi, surabaya.",
    "judul_utama": "Semarak Sambut Hari Ibu, Pemkot Surabaya Gelar Deteksi Kanker hingga Pelatihan Make-up untuk Pengemudi Ojol",
    "kata_kunci": [
     "sambut",
     "kanker",
     "pelatihan",
     "deteksi",
-    "pemkot",
-    "surabaya"
+    "surabaya",
+    "pemkot"
    ],
    "sorotan": [
     "Deteksi Kanker hingga Pelatihan Makeup, Ini Aksi Nyata Pemkot Surabaya Sambut Hari Ibu (Pemerintah Kota Surabaya)"
@@ -1433,42 +1442,6 @@
      "media": "Pemerintah Kota Surabaya",
      "platform": "Google News",
      "terbit": "2026-12-10T15:59+07:00",
-     "cuplikan": ""
-    }
-   ]
-  },
-  {
-   "id": "79c91a0524f3",
-   "tema": "kesehatan ibu",
-   "peringkat": 9,
-   "label": "Zero · Stunting · KEK · Majalengka",
-   "skor": 6.2,
-   "ringkasan": "Isu ini dibahas dalam 2 berita dari 2 sumber pada 10 Dec 2026. Inti pemberitaan: “Ada 2.473 Ibu Hamil Alami KEK, Pemkab Majalengka Gaspol Kejar Zero New Stunting 2028”. Topik yang sering muncul: kek, majalengka, kejar, zero, stunting.",
-   "judul_utama": "Ada 2.473 Ibu Hamil Alami KEK, Pemkab Majalengka Gaspol Kejar Zero New Stunting 2028",
-   "kata_kunci": [
-    "kek",
-    "majalengka",
-    "kejar",
-    "zero",
-    "stunting",
-    "gaspol"
-   ],
-   "sorotan": [],
-   "sumber": [
-    {
-     "judul": "2.473 Ibu Hamil KEK, Dinkes Majalengka Kejar Zero Stunting 2028",
-     "tautan": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTGF2YS10VnNaZkhCZnNuV29OaEhzaXpiRDBCU0hhMUxTWEZ5WV85ZUZOUU01cjBUdjVEblRLdGI4ajR0cUJMcEZuZElaMHQtbENiOXVkc0hmOEtXRmlJSlhqS1A2QjBTMUU3eFJkS1dGVEZwWUtMbjc4YktVbDJLY0FycUJYVU9pQlBKQy0xYkUwZjhqam8tbkNDc0ZSbW9qcGNTV2ljbw?oc=5",
-     "media": "RRI.co.id",
-     "platform": "Google News",
-     "terbit": "2026-12-10T13:00+07:00",
-     "cuplikan": ""
-    },
-    {
-     "judul": "Ada 2.473 Ibu Hamil Alami KEK, Pemkab Majalengka Gaspol Kejar Zero New Stunting 2028",
-     "tautan": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNTmQ1ODFVNnJCUUQwYzJkQ19MUUlDNDJlRjJaY3FsZHVPZzZENzlvejl3UEtUWk1YWDJiUE1LMFNKcnpoQ0V3Vktwam1nVUNsU0FmQlhlT3llMUM3amgwT0JDbjVaOWRmNXo3TnlQT01wdDdsd3lxWXRnYlVYNzk5eEZ2MnRmY1VmanRIOVdtbVZpeWdXOUF2aVljemdWV0QwN0EyaWpzQnI1QnlhdVdob21fSWxKdnVCWlB6Zk9ITDlFU0YteXZaT1J4S1BKOW11?oc=5",
-     "media": "TIMES Indonesia",
-     "platform": "Google News",
-     "terbit": "2026-12-10T11:15+07:00",
      "cuplikan": ""
     }
    ]
