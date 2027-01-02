@@ -1,6 +1,6 @@
 {
- "dibuat": "2027-01-02T20:31+07:00",
- "keterangan": "Indonesia (Bahasa Indonesia) · 24 jam terakhir · 02 Jan 2027 20:31 WIB · 3 tema",
+ "dibuat": "2027-01-03T02:23+07:00",
+ "keterangan": "Indonesia (Bahasa Indonesia) · 24 jam terakhir · 03 Jan 2027 02:23 WIB · 3 tema",
  "tema": [
   "kesehatan lansia",
   "kesehatan anak",
@@ -8,11 +8,11 @@
  ],
  "isu": [
   {
-   "id": "bc80d9f925b1",
+   "id": "4fa723d054c7",
    "tema": "kesehatan lansia",
    "peringkat": 1,
    "label": "Cek · Status · Bansos · Penerima",
-   "skor": 7.0,
+   "skor": 6.6,
    "ringkasan": "Isu ini dibahas dalam 2 berita dari 2 sumber pada 02 Jan 2027. Inti pemberitaan: “Cek Status Penerima Bansos Kemensos 2027 Cuma Modal KTP, Ini Caranya”. Topik yang sering muncul: status, cek, bansos, penerima, kemensos.",
    "judul_utama": "Cek Status Penerima Bansos Kemensos 2027 Cuma Modal KTP, Ini Caranya",
    "kata_kunci": [
@@ -47,63 +47,24 @@
    "artikel": [
     {
      "jenis": "terkait",
-     "media": "Lingkaran ID",
-     "judul": "Cek Bansos Kemensos 2026, Begini Cara Mengetahui Status Penerima dengan NIK KTP",
-     "url": "https://www.lingkaran.id/berita-terkini/cek-bansos-kemensos-2026-begini-cara-mengetahui-status-penerima-dengan-nik-ktp"
+     "media": "cwibc.co.id",
+     "judul": "Kemensos Sediakan Lapor Minsos untuk Cek Status Bansos",
+     "url": "https://cwibc.co.id/layanan-lapor-minsos-cek-bansos"
     },
     {
      "jenis": "terkait",
-     "media": "Indragirione.com",
-     "judul": "Bansos Kemensos 2026, 2 Cara Cek Status Penerima Lewat HP",
-     "url": "https://www.indragirione.com/2026/12/bansos-kemensos-2026-2-cara-cek-status-penerima-lewat-hp"
+     "media": "Lingkaran ID",
+     "judul": "Cek Bansos Kemensos 2026, Begini Cara Mengetahui Status Penerima dengan NIK KTP",
+     "url": "https://www.lingkaran.id/berita-terkini/cek-bansos-kemensos-2026-begini-cara-mengetahui-status-penerima-dengan-nik-ktp"
     }
    ]
   },
   {
-   "id": "37892672fee5",
+   "id": "03792351ee23",
    "tema": "kesehatan lansia",
    "peringkat": 2,
-   "label": "Petasan · Palu · Lukai",
-   "skor": 6.2,
-   "ringkasan": "Isu ini dibahas dalam 2 berita dari 2 sumber pada 01 Jan 2027. Inti pemberitaan: “Lansia Terkena Serpihan Petasan di Lapangan Vatulemo Palu saat Malam Pergantian Tahun Baru 2027”. Topik yang sering muncul: petasan, palu, lukai, dilarikan, terkena.",
-   "judul_utama": "Lansia Terkena Serpihan Petasan di Lapangan Vatulemo Palu saat Malam Pergantian Tahun Baru 2027",
-   "kata_kunci": [
-    "petasan",
-    "palu",
-    "lukai",
-    "dilarikan",
-    "terkena",
-    "serpihan"
-   ],
-   "sorotan": [
-    "Petasan Tahun Baru Lukai Lansia 69 Tahun di Palu, Korban Dilarikan ke RS Bhayangkara (Butol Post)"
-   ],
-   "sumber": [
-    {
-     "judul": "Petasan Tahun Baru Lukai Lansia 69 Tahun di Palu, Korban Dilarikan ke RS Bhayangkara",
-     "tautan": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNS3VicnJRcmpGX09Vc05TdWZWVVJHT1BZR2U2NXZ5Mk9XYTdZYUZGOG5VVU9SSzNkSzI3R0t6WkYwX09xazI4a2FsNl9QRTJxaUdxdkRsOVBEV2JHWnNUZHNJaDNtd1FBWHhEdGtTc2wwREF2azJrQlpGd2JNaGVNZTVSRTQ2WUM0UWc2bFpHTnJSUW84OVFndm9wcWVWNmNYM0twTkVLOU04SFI1ZC1TcXNrVUlyZlJEQUxsZTFIaGh4MS1PemE4d2Q3MXFHSmdSNE1r?oc=5",
-     "media": "Butol Post",
-     "platform": "Google News",
-     "terbit": "2027-01-02T03:31+07:00",
-     "cuplikan": ""
-    },
-    {
-     "judul": "Lansia Terkena Serpihan Petasan di Lapangan Vatulemo Palu saat Malam Pergantian Tahun Baru 2027",
-     "tautan": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPa3BGOFJSdDUtYk8zbVZYUFM1N05NNTBZRFlIYkhtQUZ0S0pmZ1l1ZGZSWFdqd25WY2lrYld5bFZ1UXlIc2llZTJnOHA0dU9KVklPV3dtTTJEQ3FUM3hqdldTM0V2bmVKTS1mYXNmTk9yYTIzeDQ1ODZFaVU4d0hRXzFvVlh3VUMxVE4yX1RPNmNhVnBJVFc5SWxqc0h3NGxvcXA4ck0walZCLUtxaEoxa2NPZ0VPSDBMdUE?oc=5",
-     "media": "Teraskabar.id |",
-     "platform": "Google News",
-     "terbit": "2027-01-01T21:49+07:00",
-     "cuplikan": ""
-    }
-   ],
-   "artikel": []
-  },
-  {
-   "id": "f7f5da067eb9",
-   "tema": "kesehatan lansia",
-   "peringkat": 3,
    "label": "Desil · Bansos · Menyasar",
-   "skor": 5.2,
+   "skor": 4.9,
    "ringkasan": "Isu ini dibahas dalam 2 berita dari 1 sumber pada 02 Jan 2027. Inti pemberitaan: “4 Bansos 2027 untuk Desil 1-4, Ada PKH hingga BPNT Rp600 Ribu”. Topik yang sering muncul: desil, bansos, menyasar, nominalnya, pkh.",
    "judul_utama": "4 Bansos 2027 untuk Desil 1-4, Ada PKH hingga BPNT Rp600 Ribu",
    "kata_kunci": [
@@ -134,14 +95,34 @@
      "terbit": "2027-01-02T16:18+07:00",
      "cuplikan": ""
     }
+   ],
+   "artikel": [
+    {
+     "jenis": "sumber",
+     "media": "Blitar Kawentar",
+     "judul": "Bansos 2027 Siap Menyasar Desil 1-4, Ini 4 Bantuan dan Nominalnya",
+     "url": "https://blitarkawentar.jawapos.com/nasional/2701020010/bansos-2027-siap-menyasar-desil-1-4-ini-4-bantuan-dan-nominalnya"
+    },
+    {
+     "jenis": "terkait",
+     "media": "Indragirione.com",
+     "judul": "Bansos Beras 30 Kg 2027 Lanjut, Cek Penerima PKH dan BPNT",
+     "url": "https://www.indragirione.com/2027/01/bansos-beras-30-kg-2027-lanjut-cek-penerima-pkh-dan-bpnt"
+    },
+    {
+     "jenis": "terkait",
+     "media": "Liputan Jatim",
+     "judul": "Carut-marut Data Desil Bansos, Fraksi PKB Jatim: Akses Bantuan Warga Miskin Terhalang Sistem",
+     "url": "https://liputanjatim.com/berita/carut-marut-data-desil-bansos-fraksi-pkb-jatim-akses-bantuan-warga-miskin-terhalang-sistem"
+    }
    ]
   },
   {
-   "id": "a82721e79572",
+   "id": "9d6f8b8cfdce",
    "tema": "kesehatan lansia",
-   "peringkat": 4,
+   "peringkat": 3,
    "label": "Menjaga · Orang · Panduan",
-   "skor": 5.1,
+   "skor": 4.8,
    "ringkasan": "Isu ini dibahas dalam 2 berita dari 1 sumber pada 02 Jan 2027. Inti pemberitaan: “Panduan tentang cara menjaga kesehatan dan menyelamatkan orang dari hipotermia saat cuaca dingin.”. Topik yang sering muncul: menjaga, orang, panduan, menyelamatkan, hipotermia.",
    "judul_utama": "Panduan tentang cara menjaga kesehatan dan menyelamatkan orang dari hipotermia saat cuaca dingin.",
    "kata_kunci": [
@@ -172,52 +153,34 @@
      "terbit": "2027-01-02T09:27+07:00",
      "cuplikan": ""
     }
-   ]
-  },
-  {
-   "id": "39c847317a50",
-   "tema": "kesehatan lansia",
-   "peringkat": 5,
-   "label": "Dingin · Ekstrem · Risiko · Cuaca",
-   "skor": 4.9,
-   "ringkasan": "Isu ini dibahas dalam 2 berita dari 1 sumber antara 01 Jan 2027 dan 02 Jan 2027. Inti pemberitaan: “Orang lanjut usia menghadapi peningkatan risiko masalah kesehatan selama periode cuaca dingin yang ekstrem.”. Topik yang sering muncul: ekstrem, risiko, cuaca, dingin, menanggapi.",
-   "judul_utama": "Orang lanjut usia menghadapi peningkatan risiko masalah kesehatan selama periode cuaca dingin yang ekstrem.",
-   "kata_kunci": [
-    "ekstrem",
-    "risiko",
-    "cuaca",
-    "dingin",
-    "menanggapi",
-    "lanjut"
    ],
-   "sorotan": [
-    "Cuaca dingin yang ekstrem meningkatkan risiko penyakit; sektor kesehatan secara proaktif menanggapi hal ini. (Vietnam.vn)"
-   ],
-   "sumber": [
+   "artikel": [
     {
-     "judul": "Cuaca dingin yang ekstrem meningkatkan risiko penyakit; sektor kesehatan secara proaktif menanggapi hal ini.",
-     "tautan": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTnNtcHhITGs0YUlhazVibDhpSVhaZXQ5cUFpS3pFemV1dGZmaFd1S2FTTUhWUXNKcm1leC1IOEpRYlA4UXJzS0RGNmhqbGloV1RjblU3VlA4YWFyOWJNMDRHUEJCRHNIaDVyWlczLUVVX0J6SUtmdmRpbFZTMlRWcnVRbFB1MEE2Q0Y1MUpUQ1M?oc=5",
+     "jenis": "sumber",
      "media": "Vietnam.vn",
-     "platform": "Google News",
-     "terbit": "2027-01-02T09:31+07:00",
-     "cuplikan": ""
+     "judul": "Panduan tentang cara menjaga kesehatan dan menyelamatkan orang dari hipotermia saat cuaca dingin.",
+     "url": "https://www.vietnam.vn/id/huong-dan-cach-giu-suc-khoe-cuu-nguoi-ha-than-nhiet-trong-nhung-ngay-gia-ret"
     },
     {
-     "judul": "Orang lanjut usia menghadapi peningkatan risiko masalah kesehatan selama periode cuaca dingin yang ekstrem.",
-     "tautan": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRjVQQUVmUU9EU243MTRLQl9OWWtSZjNhNVFHU3FPTW16VnlDYjJzR0xMM2dmVWQ1ZzhZd2hQUTFJZVdvNFJxeExwS3A2bVRCUnVkckFybFJTOFlURElBLWtMNDFxN1hvWXM1S04wR3dVLWlEZVVmb3cxdXFodHByczBXNm5TNFdmcHNSYTFzbnU3SW9yNDh3bHBqWm1MN0pQTDdOOUYwRDcyUQ?oc=5",
-     "media": "Vietnam.vn",
-     "platform": "Google News",
-     "terbit": "2027-01-01T21:33+07:00",
-     "cuplikan": ""
+     "jenis": "terkait",
+     "media": "Kompas.com",
+     "judul": "Dari Pet Hotel hingga Penitipan Rumahan, Cara Pemilik Anabul Menjaga Kesayangan Saat Liburan",
+     "url": "https://megapolitan.kompas.com/read/2026/12/30/09243871/dari-pet-hotel-hingga-penitipan-rumahan-cara-pemilik-anabul-menjaga"
+    },
+    {
+     "jenis": "terkait",
+     "media": "Olenka",
+     "judul": "Kulit Bayi Lebih Rentan dari Kulit Dewasa, Bagaimana Anjuran Dokter tentang Cara Merawat Kulit Si Kecil?",
+     "url": "https://olenka.id/kulit-bayi-lebih-rentan-dari-kulit-dewasa-bagaimana-anjuran-dokter-tentang-cara-merawat-kulit-si-kecil"
     }
    ]
   },
   {
-   "id": "5bfd7113ade7",
+   "id": "365c42871f04",
    "tema": "kesehatan lansia",
-   "peringkat": 6,
+   "peringkat": 4,
    "label": "Rasa · Marah · Berita · Terkini",
-   "skor": 4.9,
+   "skor": 4.7,
    "ringkasan": "Isu ini dibahas dalam 2 berita dari 1 sumber pada 02 Jan 2027. Inti pemberitaan: “Berita Terkini Harian Dampak Rasa Marah Pada Kesehatan Lansia Terbaru Hari Ini”. Topik yang sering muncul: rasa, marah, berita, terkini, harian.",
    "judul_utama": "Berita Terkini Harian Dampak Rasa Marah Pada Kesehatan Lansia Terbaru Hari Ini",
    "kata_kunci": [
@@ -248,42 +211,159 @@
      "terbit": "2027-01-02T09:03+07:00",
      "cuplikan": ""
     }
+   ],
+   "artikel": [
+    {
+     "jenis": "sumber",
+     "media": "Kompas.com",
+     "judul": "Dibanding Kesedihan, Rasa Marah Lebih Berbahaya untuk Kesehatan Lansia",
+     "url": "https://lifestyle.kompas.com/read/2027/01/02/090300720/dibanding-kesedihan-rasa-marah-lebih-berbahaya-untuk-kesehatan-lansia"
+    },
+    {
+     "jenis": "terkait",
+     "media": "Jalan Damai",
+     "judul": "Amarah yang Diulang-ulang oleh Algoritma",
+     "url": "https://jalandamai.org/amarah-yang-diulang-ulang-oleh-algoritma.html"
+    },
+    {
+     "jenis": "terkait",
+     "media": "depok pos",
+     "judul": "Pengaruh Dzikir terhadap Regulasi Emosi",
+     "url": "https://www.depokpos.com/2027/01/pengaruh-dzikir-terhadap-regulasi-emosi/"
+    }
    ]
   },
   {
-   "id": "8dd4fa786a29",
+   "id": "ea1f239707be",
    "tema": "kesehatan lansia",
-   "peringkat": 7,
-   "label": "Cari · Rumput · Ternak",
-   "skor": 4.5,
-   "ringkasan": "Isu ini dibahas dalam 1 berita dari 1 sumber pada 02 Jan 2027. Inti pemberitaan: “Cari Rumput untuk Ternak, Lansia di Tanggungharjo Tewas Tertemper Kereta Api”. Topik yang sering muncul: cari, rumput, ternak, tanggungharjo, tertemper.",
-   "judul_utama": "Cari Rumput untuk Ternak, Lansia di Tanggungharjo Tewas Tertemper Kereta Api",
+   "peringkat": 5,
+   "label": "Penduduk · Jatim · Lanjut",
+   "skor": 4.4,
+   "ringkasan": "Isu ini dibahas dalam 1 berita dari 1 sumber pada 02 Jan 2027. Inti pemberitaan: “15,4 Persen Penduduk Jatim Berusia Lanjut, Pentingnya Lingkungan yang Mendukung Kemandirian”. Topik yang sering muncul: penduduk, jatim, lanjut, pentingnya, lingkungan.",
+   "judul_utama": "15,4 Persen Penduduk Jatim Berusia Lanjut, Pentingnya Lingkungan yang Mendukung Kemandirian",
    "kata_kunci": [
-    "cari",
-    "rumput",
-    "ternak",
-    "tanggungharjo",
-    "tertemper",
-    "kereta"
+    "penduduk",
+    "jatim",
+    "lanjut",
+    "pentingnya",
+    "lingkungan",
+    "mendukung"
    ],
    "sorotan": [],
    "sumber": [
     {
-     "judul": "Cari Rumput untuk Ternak, Lansia di Tanggungharjo Tewas Tertemper Kereta Api",
-     "tautan": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPY0YyNjBsTkU5cHVpZkxobXNlNHRwdG9SdWZXb2lqTTduWF9qbFpGZUV5cjYyTThPSWszTmdZOW5ZSXB6aWI1Zkt2TF9UNWwxM0Jfck1LZHNjaUR3MVdRZGZYZm1MWVIxMUtoN0hlRkYzb3FvTEZqZy1hWTQydGoyZGd2YTc4UG5BaG9nbndXNTJfcnFwcFF3LXk4T2tUX1hv?oc=5",
-     "media": "kabarjateng.id",
+     "judul": "15,4 Persen Penduduk Jatim Berusia Lanjut, Pentingnya Lingkungan yang Mendukung Kemandirian",
+     "tautan": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPbWlkTVh4MV93aEFzdlFIYmE2UHVmLTA5RDJHWEpwN2YxSldSYjN6LWoxZ2hpV2gzQS10ZzJoMzJuMHREVzlTYmFrWnQ2WnBSTkI5cll4b1JUQWV4eV9hSVlqOHg2cWlyUHgwenlnOHdjbElmTmVob1JlSEcxMUVVQ1FLeXBTNDJCVEc2WWhiN2FkM2R6dkItYkdfM0NDWVlVVWpaYWRMWVBNeWJOVFU4eTQ0LWpkRXl6dFpiREl5OU1RWGFpdUxKT3RLNXk1NkMtdHk1aFNuTQ?oc=5",
+     "media": "TIMES Jatim",
      "platform": "Google News",
-     "terbit": "2027-01-02T20:22+07:00",
+     "terbit": "2027-01-03T01:15+07:00",
+     "cuplikan": ""
+    }
+   ],
+   "artikel": [
+    {
+     "jenis": "terkait",
+     "media": "gesuri.id",
+     "judul": "Deni Wicaksono Minta Evaluasi APBD Jatim Berpihak pada Pengentasan Kemiskinan dan Penciptaan Kerja",
+     "url": "https://www.gesuri.id/pemerintahan/deni-wicaksono-minta-evaluasi-apbd-jatim-berpihak-pada-pengentasan-kemiskinan-dan-penciptaan-kerja-b2qgqZbk0e"
+    },
+    {
+     "jenis": "terkait",
+     "media": "selalu.id",
+     "judul": "Angka Kemiskinan Jember 2026 Lampaui Target RPJMD, di Bawah Rata-rata Jatim",
+     "url": "https://selalu.id/news-17314-angka-kemiskinan-jember-2026-lampaui-target-rpjmd-di-bawah-rata-rata-jatim"
+    }
+   ]
+  },
+  {
+   "id": "33cc73db31ba",
+   "tema": "kesehatan lansia",
+   "peringkat": 6,
+   "label": "Festival · Adiyuswa · Hadirkan",
+   "skor": 4.4,
+   "ringkasan": "Isu ini dibahas dalam 1 berita dari 1 sumber pada 02 Jan 2027. Inti pemberitaan: “Festival Adiyuswa 2026 Hadirkan Ruang Ekspresi bagi Para Lansia”. Topik yang sering muncul: festival, adiyuswa, hadirkan, ekspresi, ruang.",
+   "judul_utama": "Festival Adiyuswa 2026 Hadirkan Ruang Ekspresi bagi Para Lansia",
+   "kata_kunci": [
+    "festival",
+    "adiyuswa",
+    "hadirkan",
+    "ekspresi",
+    "ruang"
+   ],
+   "sorotan": [],
+   "sumber": [
+    {
+     "judul": "Festival Adiyuswa 2026 Hadirkan Ruang Ekspresi bagi Para Lansia",
+     "tautan": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNNC1Md0EzaXZHbkFPcEt3Mm80OTctNDB4VGpXY3FmbEFSendVaVhHUkgzX3F6WU9LOFZNMWEtSjFLbW85NmJucWF6LXlSdm00NEo0UUNHTnZ2cmFFcUpuLU9Tek9WampkWWs5LUlKWkFtdktjeDUwc1BoUG9qSU1HNTJXd0ZzWTlsSVpHVkNDWDhlcWdMSXYwdFFfdWxzLXdRMGk3bnVyMERqMXNXMUQxeVlLM3ktMmZfRU5rUXFJT1I4NzBaZmpsNEln?oc=5",
+     "media": "Kompasiana.com",
+     "platform": "Google News",
+     "terbit": "2027-01-03T00:32+07:00",
      "cuplikan": ""
     }
    ]
   },
   {
-   "id": "e67893b1be0a",
+   "id": "f56d6f6deaf1",
+   "tema": "kesehatan lansia",
+   "peringkat": 7,
+   "label": "Kasus · Stunting · Jayapura",
+   "skor": 4.3,
+   "ringkasan": "Isu ini dibahas dalam 1 berita dari 1 sumber pada 02 Jan 2027. Inti pemberitaan: “Kasus Stunting di Kota Jayapura Turun Drastis, Layanan Puskesmas 24 Jam”. Topik yang sering muncul: kasus, stunting, jayapura, turun, drastis.",
+   "judul_utama": "Kasus Stunting di Kota Jayapura Turun Drastis, Layanan Puskesmas 24 Jam",
+   "kata_kunci": [
+    "kasus",
+    "stunting",
+    "jayapura",
+    "turun",
+    "drastis",
+    "puskesmas"
+   ],
+   "sorotan": [],
+   "sumber": [
+    {
+     "judul": "Kasus Stunting di Kota Jayapura Turun Drastis, Layanan Puskesmas 24 Jam",
+     "tautan": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNYk5SR29pUU5kNDdJR1J0LUxKY0x2ZEJRbDJfN2tBNk91NkZUdWlTTHVUQ1lTMXM0ak11VkhnUi1zeVhvNkFZU0ZPd3ZpeFptSlRWTWhJOHpKTzN6VF93eUdpVHBKV2hSQlUxd2E3N3BHdlVObEdGVmRnOG1MeV9uMmxRQXZyUGtmb1FJM0FremtHVEUzMEMxbE9PakN0b3BJX0tvdGF0dWVDQjNCX2FvTDZTS3JkU00?oc=5",
+     "media": "RRI.co.id",
+     "platform": "Google News",
+     "terbit": "2027-01-03T00:02+07:00",
+     "cuplikan": ""
+    }
+   ]
+  },
+  {
+   "id": "28fa233a01a2",
    "tema": "kesehatan lansia",
    "peringkat": 8,
+   "label": "Tim · Pemantauan · Jarak",
+   "skor": 4.3,
+   "ringkasan": "Isu ini dibahas dalam 1 berita dari 1 sumber pada 02 Jan 2027. Inti pemberitaan: “Apa yang Dibutuhkan Tim Perawatan Lansia dari Pemantauan Jarak Jauh?”. Topik yang sering muncul: tim, pemantauan, jarak, jauh, dibutuhkan.",
+   "judul_utama": "Apa yang Dibutuhkan Tim Perawatan Lansia dari Pemantauan Jarak Jauh?",
+   "kata_kunci": [
+    "tim",
+    "pemantauan",
+    "jarak",
+    "jauh",
+    "dibutuhkan",
+    "perawatan"
+   ],
+   "sorotan": [],
+   "sumber": [
+    {
+     "judul": "Apa yang Dibutuhkan Tim Perawatan Lansia dari Pemantauan Jarak Jauh?",
+     "tautan": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNZmlScUYtMklmSHVxZTdUaWJPNkJhS3NYX3R5bmptVVVWWXVoV3BsWU1MelcxZlBSVkdzV0doLWFtWFN5dHFjZlJuazBZcUpFQ1lScjllbmt2YW8xeHFYdlRiTktuV3pIa3FLOVJmUGRCUmxOWnFMMDYzYmM0TFIwdFA5dU1WQQ?oc=5",
+     "media": "Vietnam.vn",
+     "platform": "Google News",
+     "terbit": "2027-01-02T23:02+07:00",
+     "cuplikan": ""
+    }
+   ]
+  },
+  {
+   "id": "675d165fec1d",
+   "tema": "kesehatan lansia",
+   "peringkat": 9,
    "label": "Rumah · Pulang · Sakit",
-   "skor": 4.4,
+   "skor": 4.1,
    "ringkasan": "Isu ini dibahas dalam 1 berita dari 1 sumber pada 02 Jan 2027. Inti pemberitaan: “Pulang dari Rumah Sakit Terjebak Banjir, Lansia di Pringsewu Dibantu Polisi hingga ke Rumah”. Topik yang sering muncul: rumah, pulang, sakit, terjebak, banjir.",
    "judul_utama": "Pulang dari Rumah Sakit Terjebak Banjir, Lansia di Pringsewu Dibantu Polisi hingga ke Rumah",
    "kata_kunci": [
@@ -307,53 +387,34 @@
    ]
   },
   {
-   "id": "bbce027e545f",
-   "tema": "kesehatan lansia",
-   "peringkat": 9,
-   "label": "Medis · Rekam · Elektronik",
-   "skor": 4.3,
-   "ringkasan": "Isu ini dibahas dalam 1 berita dari 1 sumber pada 02 Jan 2027. Inti pemberitaan: “Rekam medis elektronik - Solusi inovatif untuk meningkatkan kualitas pemeriksaan dan pengobatan medis.”. Topik yang sering muncul: medis, rekam, elektronik, solusi, inovatif.",
-   "judul_utama": "Rekam medis elektronik - Solusi inovatif untuk meningkatkan kualitas pemeriksaan dan pengobatan medis.",
-   "kata_kunci": [
-    "medis",
-    "rekam",
-    "elektronik",
-    "solusi",
-    "inovatif",
-    "kualitas"
-   ],
-   "sorotan": [],
-   "sumber": [
-    {
-     "judul": "Rekam medis elektronik - Solusi inovatif untuk meningkatkan kualitas pemeriksaan dan pengobatan medis.",
-     "tautan": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPS3dBQW42NlZRb2RVcTI5b1BYVzVhdDE1N3Y3X1Jrc1doUzZCT2cyRk9PNFdFWURvbWp1NmNLSngtbEdkX3ZEU1ZlYVNtRDB6eGw3VFhHNWJ5R01jMkkyWG1uN0sxTWJJYlFHQ0F3UXJZczlYbE5PaVAyNDZTd2Y3Mkp1T0lEVEFUa3NJUEk3T3AzczNnOHpyZnJR?oc=5",
-     "media": "Vietnam.vn",
-     "platform": "Google News",
-     "terbit": "2027-01-02T18:29+07:00",
-     "cuplikan": ""
-    }
-   ]
-  },
-  {
-   "id": "3f3065f43d97",
+   "id": "cb7153a709f8",
    "tema": "kesehatan anak",
    "peringkat": 1,
-   "label": "Boesoirie · Perkuat · Chasan · RSUD",
-   "skor": 6.8,
-   "ringkasan": "Isu ini dibahas dalam 2 berita dari 2 sumber pada 02 Jan 2027. Inti pemberitaan: “Kenali, Stabilkan, Rujuk: RSUD Chasan Boesoirie Perkuat Garda Depan Bedah Anak”. Topik yang sering muncul: chasan, boesoirie, rsud, perkuat, penanganan.",
+   "label": "Chasan · Boesoirie · RSUD · Bedah",
+   "skor": 9.0,
+   "ringkasan": "Isu ini dibahas dalam 3 berita dari 3 sumber pada 02 Jan 2027. Inti pemberitaan: “Kenali, Stabilkan, Rujuk: RSUD Chasan Boesoirie Perkuat Garda Depan Bedah Anak”. Topik yang sering muncul: chasan, boesoirie, rsud, bedah, perkuat.",
    "judul_utama": "Kenali, Stabilkan, Rujuk: RSUD Chasan Boesoirie Perkuat Garda Depan Bedah Anak",
    "kata_kunci": [
     "chasan",
     "boesoirie",
     "rsud",
+    "bedah",
     "perkuat",
-    "penanganan",
-    "maluku"
+    "kenali"
    ],
    "sorotan": [
+    "RSUD Chasan Boesoirie Malut Dorong Dokter Umum Kenali Kegawatdaruratan Bedah Anak Sejak Dini (Tribunternate.com)",
     "RSUD Chasan Boesoirie Perkuat Penanganan Darurat Anak di Maluku Utara (halmaheranesia.com)"
    ],
    "sumber": [
+    {
+     "judul": "RSUD Chasan Boesoirie Malut Dorong Dokter Umum Kenali Kegawatdaruratan Bedah Anak Sejak Dini",
+     "tautan": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPaFpwV3JNaUZMcWRfdTJTZVpPczlNUFJZS0xaTnpqRzFleGZ6b2xHUFVTSWVFdTkwaDRSd2N2UFdmWW9JbnhCREs2dW1RckxRVmR0TGZHaGV2aEF2UjZCbTBieDlSeU9nekROV3phTjJtNmlLc0dLZ3NoTmt6WHlVZG1NTEMzVG1QeVVScWN5SFZPX2tfel9lYWFYZEh3TDdQM3B2SFhleFZXTUtIRE1Gc19rR3dGZVNOYzB1MzVXY2NjZjc5VDM4SUpIelN2Q2dYbG5zOE1Hel9zV2s?oc=5",
+     "media": "Tribunternate.com",
+     "platform": "Google News",
+     "terbit": "2027-01-02T18:26+07:00",
+     "cuplikan": ""
+    },
     {
      "judul": "RSUD Chasan Boesoirie Perkuat Penanganan Darurat Anak di Maluku Utara",
      "tautan": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcGMxMnNKUFQ3SGRqMnJfQ25ETGdvM0RsTE1mRXpoLTBaQ3hkUmctZC1rdDRQTVFHN0Q4bWhfT2lZTmk0T1ZibUxfWjFVSTNBZTFWZUFfM1ZMcnRJekF6SWZTYUlkb1NjdGNOSGhFSkF2SG1Bcmp0THkyT251SHFIU3Awek5MNEFyMUV1aG9GbmkxZ2E1bnBJcXBOSE84cFB0aHlpZE9SZU5qLUFs?oc=5",
@@ -374,6 +435,12 @@
    "artikel": [
     {
      "jenis": "sumber",
+     "media": "halmaheranesia.com",
+     "judul": "RSUD Chasan Boesoirie Perkuat Penanganan Darurat Anak di Maluku Utara",
+     "url": "https://halmaheranesia.com/2027/01/02/rsud-chasan-boesoirie-perkuat-penanganan-darurat-anak-di-maluku-utara/"
+    },
+    {
+     "jenis": "sumber",
      "media": "tandaseru.com",
      "judul": "Kenali, Stabilkan, Rujuk: RSUD Chasan Boesoirie Perkuat Garda Depan Bedah Anak",
      "url": "https://www.tandaseru.com/2027/01/02/kenali-stabilkan-rujuk-rsud-chasan-boesoirie-perkuat-garda-depan-bedah-anak/"
@@ -387,376 +454,295 @@
    ]
   },
   {
-   "id": "dae397b9df3b",
+   "id": "9e9163686ee8",
    "tema": "kesehatan anak",
    "peringkat": 2,
-   "label": "Tangan · Pintar · China · Jam",
+   "label": "Khitanan · Massal · Gelar · BRI",
    "skor": 6.5,
-   "ringkasan": "Isu ini dibahas dalam 2 berita dari 2 sumber antara 01 Jan 2027 dan 02 Jan 2027. Inti pemberitaan: “China atur jam tangan pintar anak dari tayangan iklan hingga fitur AI”. Topik yang sering muncul: china, pintar, jam, tangan, berlakukan.",
-   "judul_utama": "China atur jam tangan pintar anak dari tayangan iklan hingga fitur AI",
+   "ringkasan": "Isu ini dibahas dalam 2 berita dari 2 sumber pada 02 Jan 2027. Inti pemberitaan: “DPD PPNI Jember Bersama PC Muslimat NU Gelar Khitanan Massal Di Kecamatan Kalisat.”. Topik yang sering muncul: gelar, khitanan, massal, bri, wonosari.",
+   "judul_utama": "DPD PPNI Jember Bersama PC Muslimat NU Gelar Khitanan Massal Di Kecamatan Kalisat.",
    "kata_kunci": [
-    "china",
-    "pintar",
-    "jam",
-    "tangan",
-    "berlakukan",
-    "standar"
+    "gelar",
+    "khitanan",
+    "massal",
+    "bri",
+    "wonosari",
+    "pensiunan"
    ],
    "sorotan": [
-    "China Berlakukan Standar Keamanan Baru untuk Jam Tangan Pintar Anak (pantau.com)"
+    "BRI BO Wonosari Gelar Khitanan Massal dan Berbagi kepada Pensiunan Sambut HUT ke-131 (Jejak Narasi)"
    ],
    "sumber": [
     {
-     "judul": "China Berlakukan Standar Keamanan Baru untuk Jam Tangan Pintar Anak",
-     "tautan": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaFBNYjJsTTd1RHN3V3lDcmtfbzNKSUpTM09qdWZjZG5tUWRLSDY5UXUyZXZONmtaMzV1MmlDSmY4bDBOei1DLUNzRUJTa1NJaW9GYWpkOEs4ZU0xUnJQSEd6dUgzTDVuYkhEbHlza0Q5QjJMZF9ROGhNa3hRNzdPLVM3TFA1eGI5Q1pGdE8tenpZWkJNSzYxelFBSXhLNklMTzdybUJxUTQ0dlFmTnlTRHY1WQ?oc=5",
-     "media": "pantau.com",
+     "judul": "BRI BO Wonosari Gelar Khitanan Massal dan Berbagi kepada Pensiunan Sambut HUT ke-131",
+     "tautan": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYXFQYXFqNEh3ck9fdElLUF9WamxVZE9zMC1CQWRXN3JBTkxmbFpBS0VHV3U1QzAxWHJva293OHZyR2dsdXNLRTM5R2lSMFQ3RnNueGtOVmdsaXBLWjBzQVQtbV9rNk9QU1pkaFdfSTNjTG5tRjNmeW5tYmZ3MkI2QzNvei0wZkdnZzRRRGNaZGJ6S0c1ajZOWlJHM1gxaVBjXy16NFB4bUkxbDRTSDJOV2x5bWpldGZXX2lF?oc=5",
+     "media": "Jejak Narasi",
      "platform": "Google News",
-     "terbit": "2027-01-02T11:31+07:00",
+     "terbit": "2027-01-02T18:45+07:00",
      "cuplikan": ""
     },
     {
-     "judul": "China atur jam tangan pintar anak dari tayangan iklan hingga fitur AI",
-     "tautan": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdDVkSDQwMXN2ajdDVFo1SVNZbTRDT204dUVGY0tjSHRYRjRfNDJDY0Q1Ukd1dTZITEk1czM1VUlsc1JnUUNoZkJNS21DVi1WbkxCbmxhZlhtOHMxa1R1eTVTeXc3NFpkck1BUHNBUDhFS2hvUEw4THR6cWpqSGxEVURLYU9DRTdiMVB2cXdNMDNFTnhneEI3Qjg1Y3FUYXFONk8tY0pDdVdaOWk4VGVmRdIBswFBVV95cUxPRFRuX3J2Q1FEVWtJck9LUGZrckc3TVhNeGlzaUF3SVBKc1J5MlBhdzJoVkpNVGljVkhPQVlIbUlvQzRVUmk0am1lU3ljMFVNaVBxcDZYeWdNbUVENU0zcXIxbl9jYlJYR0dOYWZyZklGaWZKcVZCbjA2LUh0Y2tQN0FEUGRFQ0c2U294aUhTYXdweDZYOVB2N182TFdEakUtbkdqYlFWNFV6STZxNjJhR3N0MA?oc=5",
-     "media": "ANTARA News",
+     "judul": "DPD PPNI Jember Bersama PC Muslimat NU Gelar Khitanan Massal Di Kecamatan Kalisat.",
+     "tautan": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZWRJc3VxS1p0ZGw4RGRCOFZ1R19fSWIwRlZVc3hXWDM3UnJ3ajJYczZkTWN3dmtZSnZFRm05VmR5NWJqSzhmSjRVWEdnUklnRWVlOEhxQWpvX3FnYlU0NW1VMVhOTl9IWGQtX09xZzZEZEYxWXlKeklRSnloUDFIYU45cGNfY2tDaUQ2MW9PbDBibHV1Z0pmdEI3ZVp6Q1ZJNllfNA?oc=5",
+     "media": "https://detailnews.id/",
      "platform": "Google News",
-     "terbit": "2027-01-01T21:45+07:00",
+     "terbit": "2027-01-02T07:00+07:00",
      "cuplikan": ""
     }
    ],
    "artikel": [
     {
      "jenis": "sumber",
-     "media": "pantau.com",
-     "judul": "China Berlakukan Standar Keamanan Baru untuk Jam Tangan Pintar Anak",
-     "url": "https://www.pantau.com/teknologi-sains/389539/china-berlakukan-standar-keamanan-baru-untuk-jam-tangan-pintar-anak"
+     "media": "Jejak Narasi",
+     "judul": "BRI BO Wonosari Gelar Khitanan Massal dan Berbagi kepada Pensiunan Sambut HUT ke-131",
+     "url": "https://jejaknarasi.id/2027/01/01/bri-bo-wonosari-gelar-khitanan-massal-dan-berbagi-kepada-pensiunan-sambut-hut-ke-131/"
+    },
+    {
+     "jenis": "sumber",
+     "media": "https://detailnews.id/",
+     "judul": "DPD PPNI Jember Bersama PC Muslimat NU Gelar Khitanan Massal Di Kecamatan Kalisat.",
+     "url": "https://detailnews.id/dpd-ppni-jember-bersama-pcnu-gelar-khitanan-massal-di-masjid-al-barokah-kalisat/"
     },
     {
      "jenis": "terkait",
-     "media": "Vietnam.vn",
-     "judul": "Pasar jam tangan pintar tidak lagi mengalami pertumbuhan pesat; fokusnya bergeser ke kebugaran.",
-     "url": "https://www.vietnam.vn/id/smartwatch-het-tang-truong-nong-chuyen-trong-tam-vao-tap-luyen"
+     "media": "YBM BRILiaN -",
+     "judul": "Khitanan Massal di Palembang Meriahkan HUT BRI",
+     "url": "https://ybmbrilian.id/menyemarakkan-ulang-tahun-bri-ke-131-ybm-brilian-gelar-khitanan-massal-di-palembang/"
     },
     {
      "jenis": "terkait",
-     "media": "Koran Jakarta",
-     "judul": "Pantau Risiko Hipertensi hingga Aktivitas Olahraga Lewat Smartwatch",
-     "url": "https://koran-jakarta.com/2027-01-01/pantau-risiko-hipertensi-hingga-aktivitas-olahraga-lewat-smartwatch"
+     "media": "lenteraKalimantan.com",
+     "judul": "Semarak HUT ke-131, BRI BO Rantau Gelar Khitanan Massal untuk 50 Anak di Tapin",
+     "url": "https://lenterakalimantan.com/2026/12/semarak-hut-ke-131-bri-bo-rantau-gelar-khitanan-massal-untuk-50-anak-di-tapin/"
     }
    ]
   },
   {
-   "id": "c250641bb21c",
+   "id": "1554e5b15db5",
    "tema": "kesehatan anak",
    "peringkat": 3,
-   "label": "Cianjur · Kehamilan · Tertinggi",
-   "skor": 6.4,
-   "ringkasan": "Isu ini dibahas dalam 2 berita dari 2 sumber pada 02 Jan 2027. Inti pemberitaan: “Miris! Cianjur Tertinggi Kasus Kehamilan Usia Anak di Jabar”. Topik yang sering muncul: cianjur, kehamilan, tertinggi, jabar, bps.",
-   "judul_utama": "Miris! Cianjur Tertinggi Kasus Kehamilan Usia Anak di Jabar",
+   "label": "PKK · Cilegon · Tinjau",
+   "skor": 4.3,
+   "ringkasan": "Isu ini dibahas dalam 1 berita dari 1 sumber pada 02 Jan 2027. Inti pemberitaan: “Ketua TP PKK Kota Cilegon Tinjau Bayi Terlantar, Pastikan Kondisi Sehat dan Terawat”. Topik yang sering muncul: pkk, cilegon, tinjau, terlantar, kondisi.",
+   "judul_utama": "Ketua TP PKK Kota Cilegon Tinjau Bayi Terlantar, Pastikan Kondisi Sehat dan Terawat",
    "kata_kunci": [
-    "cianjur",
-    "kehamilan",
-    "tertinggi",
-    "jabar",
-    "bps",
-    "catat"
+    "pkk",
+    "cilegon",
+    "tinjau",
+    "terlantar",
+    "kondisi",
+    "terawat"
    ],
-   "sorotan": [
-    "BPS Ungkap Cianjur Catat Kehamilan Anak Tertinggi di Jabar (MediaKompeten)"
-   ],
+   "sorotan": [],
    "sumber": [
     {
-     "judul": "BPS Ungkap Cianjur Catat Kehamilan Anak Tertinggi di Jabar",
-     "tautan": "https://news.google.com/rss/articles/CBMiekFVX3lxTE40ZGprekFJYW8tSVlkb0E5TFBOSGVzYnluRW5ubDVqLUJGcUgxWThsTDktd1RwUy12djdENmpabWpaTXh1VmR5YmtDb1MtLU9paHctQlFDUkZMYUhYRDBWSDB2YVVZVGxlS2ZCanNsc1ltcEp0STNsNnlR?oc=5",
-     "media": "MediaKompeten",
+     "judul": "Ketua TP PKK Kota Cilegon Tinjau Bayi Terlantar, Pastikan Kondisi Sehat dan Terawat",
+     "tautan": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPeUhDZUI0blo4ZGg3NGRzSTJzd3N2TWFkQnlOU3IyWWVkQllYVmUwODFHZVE2LWswYzZ2WXd5WDM4SXNQMHZkb0NxakxSM0FoRFJJQ3lfZzRnM3k2X1hKYTBFWEJmdk5yZjh4S0o2X3BsVTNjMWNEdVhxOFpaU2RucHlCaU02MGZwakl2dHp3dl9DSm1UUW8zdkhRLU96SGFoX0tGQzkzVlBvQ1lqa0d1NkJMU1BOanZGazRkb1FwXzdvOFRrMHVjYmlsQ3JkNVdf?oc=5",
+     "media": "Berita Cilegon",
      "platform": "Google News",
-     "terbit": "2027-01-02T10:35+07:00",
-     "cuplikan": ""
-    },
-    {
-     "judul": "Miris! Cianjur Tertinggi Kasus Kehamilan Usia Anak di Jabar",
-     "tautan": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQ20xbmtYdkNEcG5ERjlwR28wNS1CYkxadG9BM3hfSW5uQWRJeFdPNVFZNVBpa0NLSVkxM1NBUVZEOWNERjNKbVlWWXAzeGNJYnJsNlVoRWRIMDFNdWFoM21qeWJqVnVFeFBJRUNrQ1ZqYjExMGZnelp0ZUxmeHFqLU9kTHBwdHNJSzI3d2Z5c1BHNlpRMExFd2FUdmRjc1l4eFlDS3dR0gGrAUFVX3lxTE5mTXNwZS1KQVBheHdvVUNhcGtNeVhoeUNfQkg0Tmo3dGV1VzIxR1FwTmNNb1dqdUkzVXdVTXcxLXZ0cHR5UHdTaVJkVV9LRy16NzJKR0lFVFBhd01jdm5KNXlPTGlFWUJfTlhOVFBhSmMtakFtZkktaUhydldBTThKRmw5UC13N1RtRjJveThtTzA5T2ZiS1B6ZGFjR0FHNDlpcVd0VDRhTEU5SQ?oc=5",
-     "media": "detikcom",
-     "platform": "Google News",
-     "terbit": "2027-01-02T10:32+07:00",
+     "terbit": "2027-01-03T00:02+07:00",
      "cuplikan": ""
     }
-   ],
-   "artikel": []
+   ]
   },
   {
-   "id": "3801497e93ae",
+   "id": "e7fcc9c400a6",
    "tema": "kesehatan anak",
    "peringkat": 4,
-   "label": "Mahasiswa · UMS · Raih · I2ASPO",
-   "skor": 6.3,
-   "ringkasan": "Isu ini dibahas dalam 2 berita dari 2 sumber antara 01 Jan 2027 dan 02 Jan 2027. Inti pemberitaan: “Mahasiswa UMS Raih Emas I2ASPO 2026, Ciptakan Platform Deteksi Dini Gangguan Tumbuh Kembang Anak”. Topik yang sering muncul: raih, i2aspo, ums, mahasiswa, gold.",
-   "judul_utama": "Mahasiswa UMS Raih Emas I2ASPO 2026, Ciptakan Platform Deteksi Dini Gangguan Tumbuh Kembang Anak",
+   "label": "Begadang · Bermain · Ponsel",
+   "skor": 4.3,
+   "ringkasan": "Isu ini dibahas dalam 1 berita dari 1 sumber pada 02 Jan 2027. Inti pemberitaan: “Kebiasaan begadang sambil bermain ponsel dan dampak buruknya terhadap kesehatan kardiovaskular dan metabolisme pada kaum muda.”. Topik yang sering muncul: begadang, bermain, ponsel, dampak, buruknya.",
+   "judul_utama": "Kebiasaan begadang sambil bermain ponsel dan dampak buruknya terhadap kesehatan kardiovaskular dan metabolisme pada kaum muda.",
    "kata_kunci": [
-    "raih",
-    "i2aspo",
-    "ums",
-    "mahasiswa",
-    "gold",
-    "medal"
+    "begadang",
+    "bermain",
+    "ponsel",
+    "dampak",
+    "buruknya",
+    "kardiovaskular"
    ],
-   "sorotan": [
-    "Raih Gold Medal I2ASPO 2026, Mahasiswa UMS Kembangkan KINDO (RRI.co.id)"
-   ],
+   "sorotan": [],
    "sumber": [
     {
-     "judul": "Raih Gold Medal I2ASPO 2026, Mahasiswa UMS Kembangkan KINDO",
-     "tautan": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUUpfWFpvcFR3M3huTzRqeXAyV0h4VzdfbFR5TEdNSDhNNmNxWGdpRDdMbzhJQzd5ZFVnU1N0a05jLTZTbDNHRlhrUS1LOUNHem9POXcyOHlzYXUxLWFpLWhtSjJfdVViaC1YN25UeldTLXBiNFMwcTY1dnRQaVJkbHB2bGhLUlhodGpLMURuV29WWTE3NHJDYTB5NWpuSlFHRE5icGtn?oc=5",
-     "media": "RRI.co.id",
+     "judul": "Kebiasaan begadang sambil bermain ponsel dan dampak buruknya terhadap kesehatan kardiovaskular dan metabolisme pada kaum muda.",
+     "tautan": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOYVZTcTVxUjRObHNZMkNCTkZxR2lLLTdJU0Y4TUNoa21zQl9rNDVINzJPRTV2M0dKNk9idjBlYWJ5N1hRZFJoYWZuUTJDMC1Uc0JoMEVHekZsMFppdFZFNHNlSUNQbHk5SEdaRnozSmN4YUtyZ2VtSEdlUnBseFE5WkZfSU9sbmgtWi1FWU5uQzRiZTlYSHJMbmdva2JGSGNKcVNqcmM4NUJxLXV2cDY5ckNpUGtTdw?oc=5",
+     "media": "Vietnam.vn",
      "platform": "Google News",
-     "terbit": "2027-01-02T08:40+07:00",
+     "terbit": "2027-01-02T23:27+07:00",
      "cuplikan": ""
-    },
-    {
-     "judul": "Mahasiswa UMS Raih Emas I2ASPO 2026, Ciptakan Platform Deteksi Dini Gangguan Tumbuh Kembang Anak",
-     "tautan": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYnhBUEdhOVR4d3dTY0dVbVB2bGh2TlhyZTAydXVtVkphejItcFlmWmxsRGdIVmpEOWxPX1RHcFM4cGFLdG4wZGZrTGNQNkl1QTBxVUR2d1hSdzZFckpiWlRIYjNVSVNyX2NzdjhzTnA5SmZqTm5oVlZ6NlpVZzh5T1B1bVpDUTNfUnkwMm1NN2tzWFVkdGFLY1dBbUcwQXJST3BEeVJidzB2a0hJM3F5QVJ3?oc=5",
-     "media": "PWMU.CO",
-     "platform": "Google News",
-     "terbit": "2027-01-01T21:28+07:00",
-     "cuplikan": ""
-    }
-   ],
-   "artikel": [
-    {
-     "jenis": "sumber",
-     "media": "PWMU.CO",
-     "judul": "Mahasiswa UMS Raih Emas I2ASPO 2026, Ciptakan Platform Deteksi Dini Gangguan Tumbuh Kembang Anak",
-     "url": "https://pwmu.co/mahasiswa-ums-raih-emas-i2aspo-2026-ciptakan-platform-deteksi-dini-gangguan-tumbuh-kembang-anak/"
-    },
-    {
-     "jenis": "terkait",
-     "media": "PWM Jateng",
-     "judul": "Inovasi KINDO Mahasiswa UMS Raih Gold Medal I2ASPO 2026 Lewat Deteksi Dini Perkembangan Anak",
-     "url": "https://pwmjateng.com/inovasi-kindo-mahasiswa-ums-raih-gold-medal-i2aspo-2026-lewat-deteksi-dini-perkembangan-anak/"
-    },
-    {
-     "jenis": "terkait",
-     "media": "Radar Solo",
-     "judul": "Mahasiswa UMS Ciptakan KINDO, Aplikasi Deteksi Dini Keterlambatan Tumbuh Kembang Anak",
-     "url": "https://radarsolo.jawapos.com/pendidikan/2612310036/mahasiswa-ums-ciptakan-kindo-aplikasi-deteksi-dini-keterlambatan-tumbuh-kembang-anak"
     }
    ]
   },
   {
-   "id": "5ed444680a9c",
+   "id": "069e6d1bf070",
    "tema": "kesehatan anak",
    "peringkat": 5,
-   "label": "Ruang · Aman · Tragedi · Malang",
-   "skor": 6.3,
-   "ringkasan": "Isu ini dibahas dalam 2 berita dari 2 sumber antara 01 Jan 2027 dan 02 Jan 2027. Inti pemberitaan: “Tragedi Malang: Alarm Darurat Kesehatan Mental dan Ruang Aman Pelajar”. Topik yang sering muncul: ruang, aman, tragedi, malang, alarm.",
-   "judul_utama": "Tragedi Malang: Alarm Darurat Kesehatan Mental dan Ruang Aman Pelajar",
+   "label": "Bandara · Tigiles · Sinak",
+   "skor": 4.2,
+   "ringkasan": "Isu ini dibahas dalam 1 berita dari 1 sumber pada 02 Jan 2027. Inti pemberitaan: “Di Bandara Tigiles Sinak! Pasgat Ajari Anak Papua Cuci Tangan, Bagi Makanan dan Buku!”. Topik yang sering muncul: bandara, tigiles, sinak, pasgat, ajari.",
+   "judul_utama": "Di Bandara Tigiles Sinak! Pasgat Ajari Anak Papua Cuci Tangan, Bagi Makanan dan Buku!",
    "kata_kunci": [
-    "ruang",
-    "aman",
-    "tragedi",
-    "malang",
-    "alarm",
-    "mental"
+    "bandara",
+    "tigiles",
+    "sinak",
+    "pasgat",
+    "ajari",
+    "cuci"
    ],
-   "sorotan": [
-    "Keluarga dan Perempuan Diajak Ciptakan Ruang Aman bagi Anak (faktakalbar)"
-   ],
+   "sorotan": [],
    "sumber": [
     {
-     "judul": "Tragedi Malang: Alarm Darurat Kesehatan Mental dan Ruang Aman Pelajar",
-     "tautan": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRWZpb1dsV28wbWVadFYtelNoTWdsWUFaSHAyc3NfakdMeEtVOHhVVjhzcVZScXRjZGZZQnk3SVVoTFpQSVlJUnp4dlhPRWpXUGJjV05LQzk3ZU1pbTlMa1hKY2JBOG5JSXhkMXhlQnN2bXl2MnY3Nk5NRVhQQUpacFg3MWdiU2p1M2xiNURQMUYwTXdUU2dtbUNFRmhmZGhZZzJQdw?oc=5",
-     "media": "depok pos",
+     "judul": "Di Bandara Tigiles Sinak! Pasgat Ajari Anak Papua Cuci Tangan, Bagi Makanan dan Buku!",
+     "tautan": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQN3phRWpFWTN5emtBZUFsejgwYlJvRlFxMGNJT2pvRFNuVWY0aW9FVkIzck85aURtaExmZ0E0a0wwa3NaT3loZU8zWkM4dm5UTTZ5aVVreDJMUUkzc0g5LTJNVHZpVjNEbDdIeV9ZWkRzb295bUdLclJUMXg1Um9yVWtiMS1rbWEyWDhlN0ZRdHRqMHRBX0tVSkNLck44VmtDdDUxc0lTdnRFQ1RaQ0I0ZHgxTUc?oc=5",
+     "media": "Portal-Komando",
      "platform": "Google News",
-     "terbit": "2027-01-02T08:33+07:00",
+     "terbit": "2027-01-02T22:48+07:00",
      "cuplikan": ""
-    },
-    {
-     "judul": "Keluarga dan Perempuan Diajak Ciptakan Ruang Aman bagi Anak",
-     "tautan": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNU5keVBRcjUwek9oVWpMUXFOY0JHS09vNTd4Y1ZmTDc3cm9Pd0Y0YWdUdThjdUV0NkJOa0R5dW1XTGI1bGk3eHRjaGhtZmFmN0ctVks0YnMyVFBKOHRRMm9UQ0NhaGxxTDFPcGNWUEZVZEt4cXRxRlJYRmhSc0s3SXFjNE1YS1MtVGJwQ1NrTHNOOW8?oc=5",
-     "media": "faktakalbar",
-     "platform": "Google News",
-     "terbit": "2027-01-02T00:15+07:00",
-     "cuplikan": ""
-    }
-   ],
-   "artikel": [
-    {
-     "jenis": "sumber",
-     "media": "depok pos",
-     "judul": "Tragedi Malang: Alarm Darurat Kesehatan Mental dan Ruang Aman Pelajar",
-     "url": "https://www.depokpos.com/2027/01/tragedi-malang-alarm-darurat-kesehatan-mental-dan-ruang-aman-pelajar/"
-    },
-    {
-     "jenis": "sumber",
-     "media": "faktakalbar",
-     "judul": "Keluarga dan Perempuan Diajak Ciptakan Ruang Aman bagi Anak",
-     "url": "https://faktakalbar.id/berita/keluarga-dan-perempuan-diajak-ciptakan-ruang-aman-bagi-anak"
-    },
-    {
-     "jenis": "terkait",
-     "media": "Nahdlatul Wathan Online",
-     "judul": "Perundungan di Malang Merenggut Nyawa, KPAI Catat 641 Kasus pada 2026",
-     "url": "https://nwonline.or.id/perundungan-di-malang-merenggut-nyawa-kpai-641-kasus/"
-    },
-    {
-     "jenis": "terkait",
-     "media": "rayatimes.id",
-     "judul": "Jawa Timur Darurat Perundungan Maut",
-     "url": "https://rayatimes.id/analisis/jawa-timur-darurat-perundungan-maut"
     }
    ]
   },
   {
-   "id": "e4376817e21d",
+   "id": "2db251f9b834",
    "tema": "kesehatan anak",
    "peringkat": 6,
-   "label": "Israel · Gaza · Serangan",
-   "skor": 6.2,
-   "ringkasan": "Isu ini dibahas dalam 2 berita dari 2 sumber pada 01 Jan 2027. Inti pemberitaan: “Israel Serang Gaza di Malam Tahun Baru, 12 Orang Meninggal, Dua Diantaranya Anak-Anak”. Topik yang sering muncul: israel, gaza, serangan, tewaskan, awal.",
-   "judul_utama": "Israel Serang Gaza di Malam Tahun Baru, 12 Orang Meninggal, Dua Diantaranya Anak-Anak",
+   "label": "Waspada · Kabut · Asap",
+   "skor": 4.2,
+   "ringkasan": "Isu ini dibahas dalam 1 berita dari 1 sumber pada 02 Jan 2027. Inti pemberitaan: “Waspada Kabut Asap, MIN 4 Tebo Teruskan Imbauan Kesehatan Puskesmas Rimbo Bujang II ke Orang Tua Murid”. Topik yang sering muncul: waspada, kabut, asap, min, tebo.",
+   "judul_utama": "Waspada Kabut Asap, MIN 4 Tebo Teruskan Imbauan Kesehatan Puskesmas Rimbo Bujang II ke Orang Tua Murid",
    "kata_kunci": [
-    "israel",
-    "gaza",
-    "serangan",
-    "tewaskan",
-    "awal",
-    "serang"
+    "waspada",
+    "kabut",
+    "asap",
+    "min",
+    "tebo",
+    "teruskan"
    ],
-   "sorotan": [
-    "Serangan Israel Tewaskan 12 Warga Gaza pada Awal 2027 (https://www.suaralandak.co.id/)"
-   ],
+   "sorotan": [],
    "sumber": [
     {
-     "judul": "Serangan Israel Tewaskan 12 Warga Gaza pada Awal 2027",
-     "tautan": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdkN0Z2pEeTV6SHBqZlFYdW5GLWp3U3Vod3o5eXc2UGJET0ZCaFZfOUd0SjFSOURaSFJsRkJVVzUtV3YyYk5BTjBrQWZwWmRtWm92aEN5a3poOXZ1WUswa0EyMmZ0Y2djZ3A4VERORUlDZzh6X09BTjV5Mmo5Sk5TRGhCQ1lMQU1GLVJv?oc=5",
-     "media": "https://www.suaralandak.co.id/",
+     "judul": "Waspada Kabut Asap, MIN 4 Tebo Teruskan Imbauan Kesehatan Puskesmas Rimbo Bujang II ke Orang Tua Murid",
+     "tautan": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNMlFtcF9SRkt4YjBleTNRNVNITDFfaHI5LXlRMC1NRXBIWFk1QlpSSWRlZmwzUm5NbS0wenhkQnQ5c05BMDlFSXBERU9Pem9ISFNzV005NXp5SXdpcEdOcjZEV3JtVDFnVnF4Z0tMWHo1amJTc0JaaTNTQUJldGFTRERwSlhiYTVoeW5HYmVGZThkMHpNTV83YkJCOU5sQ2hYRzVpRHhZall6cWFabFZ6ZUxiU3pKNW1nQ1BQZlExNzB3VEZFTUJWcTVWZEYtRkhlQnFIRTZmbHBKYmM?oc=5",
+     "media": "MIN 4 TEBO",
      "platform": "Google News",
-     "terbit": "2027-01-02T02:56+07:00",
+     "terbit": "2027-01-02T21:59+07:00",
      "cuplikan": ""
-    },
-    {
-     "judul": "Israel Serang Gaza di Malam Tahun Baru, 12 Orang Meninggal, Dua Diantaranya Anak-Anak",
-     "tautan": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQYTFLa0ltS3JDcTN6Y2JLZWRGV0M5X3NVUTQ0MmthemtESHctcW5OMDlZbUhZbFFsZWFMbzVUVllKSmJiSzkxTDAzS19pYU5SdEZEcS1rZ2ZJcDlKQUg3ZTJpVUNpMDNiSm9fbU12M3V4UGJrSUV0NnhMbVl4N1NoWmUxY3hCUkRubG05Q0pkMUg0Y0x5SGdYN2RsOTVhaXczdk5JekZodHd2LVBUdmc?oc=5",
-     "media": "Hantaran.co",
-     "platform": "Google News",
-     "terbit": "2027-01-01T20:47+07:00",
-     "cuplikan": ""
-    }
-   ],
-   "artikel": [
-    {
-     "jenis": "terkait",
-     "media": "Anadolu Ajansı",
-     "judul": "Israel tembak mati anak perempuan Palestina berusia 10 tahun di Gaza",
-     "url": "https://www.aa.com.tr/id/dunia/pelanggaran-gencatan-senjata-israel-kembali-renggut-nyawa-anak-palestina/4174336"
     }
    ]
   },
   {
-   "id": "e4b7305129a1",
+   "id": "1f19ed9f0770",
    "tema": "kesehatan anak",
    "peringkat": 7,
-   "label": "Rekomendasi · Enak · Teman",
-   "skor": 4.5,
-   "ringkasan": "Isu ini dibahas dalam 1 berita dari 1 sumber pada 02 Jan 2027. Inti pemberitaan: “15 Rekomendasi Camilan Enak untuk Teman Nonton dan Habiskan Liburan Tahun Baru di Rumah”. Topik yang sering muncul: rekomendasi, enak, teman, nonton, habiskan.",
-   "judul_utama": "15 Rekomendasi Camilan Enak untuk Teman Nonton dan Habiskan Liburan Tahun Baru di Rumah",
+   "label": "Benang · Terakhir · Siem",
+   "skor": 4.2,
+   "ringkasan": "Isu ini dibahas dalam 1 berita dari 1 sumber pada 02 Jan 2027. Inti pemberitaan: “Benang Terakhir dari Siem: Menyelamatkan Pok Tuepeun dari Kepunahan”. Topik yang sering muncul: benang, terakhir, siem, pok, tuepeun.",
+   "judul_utama": "Benang Terakhir dari Siem: Menyelamatkan Pok Tuepeun dari Kepunahan",
    "kata_kunci": [
-    "rekomendasi",
-    "enak",
-    "teman",
-    "nonton",
-    "habiskan",
-    "liburan"
+    "benang",
+    "terakhir",
+    "siem",
+    "pok",
+    "tuepeun",
+    "kepunahan"
    ],
    "sorotan": [],
    "sumber": [
     {
-     "judul": "15 Rekomendasi Camilan Enak untuk Teman Nonton dan Habiskan Liburan Tahun Baru di Rumah",
-     "tautan": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPMktXZHc0VUNVckprWlpkZmh2d0trdVB4X1A2RzI4ZEduRTR3YWF2X1JubXQ5R2JpQ0dzMjBqQ0FiMFBya2Uzc1p6UGktMExJbFZkNU1wZnV5b2IzSEc5VVFZYldyUnlXQmhqZEZpRHFRMFNwS0JfRjJUclRlVUtzRnlmY19GN3pyeXJ6T05Uc2pheElOQ19YZm9VanRya0hDN09xUkhDcUZITy05SkRfM0RzWmZBczVBcC11WTZ2UzFFemJzZDl4Um95MTZ1LWlOa1RHakQyWWdNNno1SmpYZUZhRmEzUmFj?oc=5",
-     "media": "Mantra Sukabumi",
-     "platform": "Google News",
-     "terbit": "2027-01-02T20:10+07:00",
-     "cuplikan": ""
-    }
-   ]
-  },
-  {
-   "id": "701964cc4a98",
-   "tema": "kesehatan anak",
-   "peringkat": 8,
-   "label": "Bintang · THL · Menimbun",
-   "skor": 4.4,
-   "ringkasan": "Isu ini dibahas dalam 1 berita dari 1 sumber pada 02 Jan 2027. Inti pemberitaan: “PT THL Peduli Menimbun Jalan Berlumpur Bintang- Serule Lokasi Jamur Ramung Kecamatan Bintang”. Topik yang sering muncul: bintang, thl, menimbun, jalan, berlumpur.",
-   "judul_utama": "PT THL Peduli Menimbun Jalan Berlumpur Bintang- Serule Lokasi Jamur Ramung Kecamatan Bintang",
-   "kata_kunci": [
-    "bintang",
-    "thl",
-    "menimbun",
-    "jalan",
-    "berlumpur",
-    "serule"
-   ],
-   "sorotan": [],
-   "sumber": [
-    {
-     "judul": "PT THL Peduli Menimbun Jalan Berlumpur Bintang- Serule Lokasi Jamur Ramung Kecamatan Bintang",
-     "tautan": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPeXg1dlRFNE91Y2p5aEJMMDNJYmhIa1pJNElBQncydHJOQnprVUc1dWdsZ3YyMzlVWl9EdHd3dzNaQ2VCV3RhMVpQU05RREYtU3loVTFZTTNncUExSHZYUlA0WldVZXYxY2pXZHhhbk81Y1Q0SldQNVhXdzg2VUNCTVJ3Uk1YRzg4STJNZ1pSMkR1UVl4ZF80WEF5T28waUl5Vl92UWoxQlBPbUUtYVhSQncyMzVKQQ?oc=5",
+     "judul": "Benang Terakhir dari Siem: Menyelamatkan Pok Tuepeun dari Kepunahan",
+     "tautan": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdlVReUl1a19saVdzTHlwMENoU0pydGx4Q0ttejRpRVR3WC1tWnhtQVhCX2w1ZTNnS3M5RFhBZTQtRGxHbVhvLWszdk5LaXNjWDJwNTZnblFFcld2MjlEaGY5REc5bVVtbTMwOGY1TzlhS2dLZFJtTzBrT0FhSTJrcFJtNkl1MDhpamdtWjI3QnJpNnBT?oc=5",
      "media": "satupena.co.id -",
      "platform": "Google News",
-     "terbit": "2027-01-02T18:49+07:00",
+     "terbit": "2027-01-02T21:24+07:00",
      "cuplikan": ""
     }
    ]
   },
   {
-   "id": "73f37a1a6cba",
+   "id": "c2b0ea869255",
    "tema": "kesehatan anak",
-   "peringkat": 9,
-   "label": "Terminal · Teluk · Lamong",
-   "skor": 4.4,
-   "ringkasan": "Isu ini dibahas dalam 1 berita dari 1 sumber pada 02 Jan 2027. Inti pemberitaan: “Terminal Teluk Lamong Rayakan HUT ke-13 dengan Santunan 137 Anak Yatim”. Topik yang sering muncul: terminal, teluk, lamong, rayakan, hut.",
-   "judul_utama": "Terminal Teluk Lamong Rayakan HUT ke-13 dengan Santunan 137 Anak Yatim",
+   "peringkat": 8,
+   "label": "Linge · Babinsa · Koramil",
+   "skor": 4.2,
+   "ringkasan": "Isu ini dibahas dalam 1 berita dari 1 sumber pada 02 Jan 2027. Inti pemberitaan: “Babinsa Koramil 05/Linge Sertu Triyanto Komsos Di Desa Kute Baru Kecamatan Linge”. Topik yang sering muncul: linge, babinsa, koramil, sertu, triyanto.",
+   "judul_utama": "Babinsa Koramil 05/Linge Sertu Triyanto Komsos Di Desa Kute Baru Kecamatan Linge",
    "kata_kunci": [
-    "terminal",
-    "teluk",
-    "lamong",
-    "rayakan",
-    "hut",
-    "santunan"
+    "linge",
+    "babinsa",
+    "koramil",
+    "sertu",
+    "triyanto",
+    "komsos"
    ],
    "sorotan": [],
    "sumber": [
     {
-     "judul": "Terminal Teluk Lamong Rayakan HUT ke-13 dengan Santunan 137 Anak Yatim",
-     "tautan": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOYWswR0dzRzhrNWZKelVBUXAyVzZsNWpxYjZjYUhrWEpEYS10OEd5dWwzVVpnYjZKY2E4dzIzWXdQdWtRMzJfUC12dktxY0pLVHh3VjFyMy1TVkU2N1p3YXUxQUY1WTRTMXNyWHFudXVMcVB5R1BYTHVfel9pbVlNVVU3M1o1OThuSGpTRFBXNjlwYktiNG9XTkE1eFgxS3Bia1RF?oc=5",
-     "media": "Telusur.co.id",
+     "judul": "Babinsa Koramil 05/Linge Sertu Triyanto Komsos Di Desa Kute Baru Kecamatan Linge",
+     "tautan": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWVlwTkVpY09sMnJfTWNUc0c4MW5BOFhwczgwRG1iM3dyVXF5eGVwWjdxOE9OVVo5T0FsZjRfbno0ZXBZYjFVNmx3VkVZVVQxZzVVazJBS0tnQkdjUUJjbXpoWDJYb1VfeURrakFkVWQ1c0VTNUlVNGtXMXJLV3ItV0dqWlpiWGtNLWZWZ2FKR2pKRlhPcU1VV0k1dnZ6RzVqd3ZJY0o0QQ?oc=5",
+     "media": "satupena.co.id -",
      "platform": "Google News",
-     "terbit": "2027-01-02T18:40+07:00",
+     "terbit": "2027-01-02T21:24+07:00",
      "cuplikan": ""
     }
    ]
   },
   {
-   "id": "3789c54f2f43",
+   "id": "005d6785c67f",
+   "tema": "kesehatan anak",
+   "peringkat": 9,
+   "label": "LMR · Fasilitasi · Peduli",
+   "skor": 4.2,
+   "ringkasan": "Isu ini dibahas dalam 1 berita dari 1 sumber pada 02 Jan 2027. Inti pemberitaan: “Peduli Kesehatan Anak, PT LMR Fasilitasi Khitanan Massal bagi 18 Anak di Linge”. Topik yang sering muncul: lmr, fasilitasi, peduli, linge, khitanan.",
+   "judul_utama": "Peduli Kesehatan Anak, PT LMR Fasilitasi Khitanan Massal bagi 18 Anak di Linge",
+   "kata_kunci": [
+    "lmr",
+    "fasilitasi",
+    "peduli",
+    "linge",
+    "khitanan",
+    "massal"
+   ],
+   "sorotan": [],
+   "sumber": [
+    {
+     "judul": "Peduli Kesehatan Anak, PT LMR Fasilitasi Khitanan Massal bagi 18 Anak di Linge",
+     "tautan": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSlNHcEJaSXdxQkgya3dodEJoeGl0YUpidXRjTFdQTGVyZ2gtd2RGMTJLSFV0cDI2ZGIzMUtERnk3WTBzb3JtN2RMekZ0NjBxNS1kSlk2VGdPZjYxY3EzSkNtaW5EaFZTemNSYXhWR2dqSEtNTVpYRzRFRnRMdTl1RGc1UVAtOW81a0hKZ0JfdnFjTlRaWXh3T0Q4Q3l0eDRqR1hv?oc=5",
+     "media": "satupena.co.id -",
+     "platform": "Google News",
+     "terbit": "2027-01-02T21:23+07:00",
+     "cuplikan": ""
+    }
+   ]
+  },
+  {
+   "id": "e5d40d8c0842",
    "tema": "kesehatan ibu",
    "peringkat": 1,
-   "label": "Haldy · Sabri · Irish · Bella",
-   "skor": 21.8,
-   "ringkasan": "Isu ini dibahas dalam 8 berita dari 8 sumber antara 01 Jan 2027 dan 02 Jan 2027. Inti pemberitaan: “Irish Bella dan Haldy Sabri Sambut Kelahiran Putra Pertama”. Topik yang sering muncul: haldy, sabri, irish, bella, sambut.",
+   "label": "Irish · Bella · Sabri · Haldy",
+   "skor": 21.6,
+   "ringkasan": "Isu ini dibahas dalam 8 berita dari 8 sumber antara 01 Jan 2027 dan 02 Jan 2027. Inti pemberitaan: “Irish Bella dan Haldy Sabri Sambut Kelahiran Putra Pertama”. Topik yang sering muncul: sabri, haldy, irish, bella, putra.",
    "judul_utama": "Irish Bella dan Haldy Sabri Sambut Kelahiran Putra Pertama",
    "kata_kunci": [
-    "haldy",
     "sabri",
+    "haldy",
     "irish",
     "bella",
-    "sambut",
+    "putra",
     "pertama"
    ],
    "sorotan": [
-    "Awal Tahun Penuh Haru, Irish Bella dan Haldy Sabri Sambut Anak Pertama, Berat Bayinya 3,37 Kg - Timenews (Timenews)",
+    "Irish Bella dan Haldy Sabri Beri Nama Putra Pertama Mereka Hasqiyal De Beule Sabri (Tribunnews.com)",
     "Haldy Sabri Ungkap Kondisi Irish Bella Usai Melahirkan (Demokratis.co.id)",
-    "Perjuangan Bayi Tabung Irish Bella dan Haldy Sabri Berbuah Manis (detikHOT)"
+    "Irish Bella Melahirkan Anak Pertama dari Haldy Sabri, Kabar Bahagia di Hari Pertama 2027 - Hallo Sultra (Hallo.id)"
    ],
    "sumber": [
+    {
+     "judul": "Bukan Nama Biasa, Ini Makna Hasqiyal De Beule Sabri, Putra Irish Bella dan Haldy",
+     "tautan": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNLW1zRkJqeHQzV042a2ZyYW9FdmRaNEpsMllacmtEbG1NMlE1UFNucXd3T2hpTFBKRzZ0UkppTV9Cc1d4WXNHb2ozSlVtRHQzTjJOaFkxUU9lbGNPWWotT3J0T1hrTDFEMEp1SzNSXzBxOGllWGxZWjlQRlZ0LWNzZ2xBX2xiWnZsYnJBMFUzM3Q2VklndmNNaFdDdDlmTlpvaWxwWlpkX3dZbUlVVWhyOGxKdWpGaDhaRklsNklLNU0yVDc0UV9nLTQ1ONIB0AFBVV95cUxONWkyNkw1NFZfR3N3bUI2ZG9qWjlkcmtvN0dtSTdUQUpFS0JjZk4zQ3M3NUdwd0Z1WTQ1R1dfdUJjVFQ3WGRvZ1FuY0dxdnBEeUhINEJfMlFOU1UzQUd2LUYtWGdkZ1lZMGpXQk1xOE5MRjBVek4yUUpsdTl0N1dXNVYtbVcxQVJxd2tPRUc0bzk2d2twZnBIVzFMdEFNZEEyLWlTNFg4RUNUeDVpTWpibUVsY2tENTJqbXJGZ0JqRENOUHdTbWFRbW5BdVE5SU1F?oc=5",
+     "media": "Kaltim Post",
+     "platform": "Google News",
+     "terbit": "2027-01-02T20:27+07:00",
+     "cuplikan": ""
+    },
     {
      "judul": "Haldy Sabri Ungkap Kondisi Irish Bella Usai Melahirkan",
      "tautan": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5CSVF3UG9SUWlvcDNpajJoek9ZWGU3SDh1c3cxbkZvTXo3UDV1NGdwaGRleDlMX2pXT0NLUHhvMkhsMU05UmRoR1pqS2RhOXg3Z0RDVzlkRE5oRzREd3dmaG9DWU82MkU?oc=5",
@@ -798,31 +784,29 @@
      "cuplikan": ""
     },
     {
-     "judul": "Kabar Bahagia Awal 2027: Irish Bella dan Haldy Sabri Sambut Kelahiran Putra Pertama",
-     "tautan": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNZUZaXzVmN1RDZGY3UlI1WXFJMXRRT0VvMUN2MlVEMy1rSHB6cXJXeUhfUFcxanBaR0lnUDRXc3NwbmNnMGJCU09SOVRmRmtKQlN6YzFaMWJsN2NPaFpVMUtxMWpxUjlFYi1ZaVhYU2k4bWEzYkJPRlpBUlBNbkdNRU5Nd2NQVGtXM0EzNnNZYldFbUR4bDFXSUd5Y0RSdV80Z21XcVAxWDhzLUZjc3pJZXZiZnBsdHpXUktCNmRuRkU0bTczZTMwem9JeWZ1R2s?oc=5",
-     "media": "Medcom.id",
+     "judul": "Irish Bella dan Haldy Sabri Beri Nama Putra Pertama Mereka Hasqiyal De Beule Sabri",
+     "tautan": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSnhueGRPMFJpaXM2dXoxVUk3V0F2OTROaWJ0QVZVSURJVmEwSlM3QVNfQktoVkpYUjNfUTcxSVhJc0xtU1pFS0JTc2JHdHJJWTJicnhhbnVWTHpWSEJSbXZGQTlzZjg3M05mRXllQ000Zi1pSXZkUkdLRGtfUmlkRllqMDZSOGMwRWRTU0p1RF9Fem9OajNnQTJNZUVuZVFmTDJ4NWZHX1pOZWxyb1NPVzJtdzhEYUdSeFBBS2hGSmg?oc=5",
+     "media": "Tribunnews.com",
      "platform": "Google News",
-     "terbit": "2027-01-01T20:55+07:00",
+     "terbit": "2027-01-02T09:42+07:00",
      "cuplikan": ""
     },
     {
-     "judul": "Awal Tahun Penuh Haru, Irish Bella dan Haldy Sabri Sambut Anak Pertama, Berat Bayinya 3,37 Kilogram - Suara Merdeka Pekalongan",
-     "tautan": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOcUVXM3ZmWTdnb01YTmFHNnZlUi1EUWZWR2JlaU81RUlMdWlRNkRZMTN5LW9FTE9NODV0UHJ1eE0yTGZCVmJiX3IwTVRhU043VGphR3hvOHMtRVVqaEpxVDRqYVk3b3BISWN0bGhSTGotZ0stelBRb0Z1aS1VM3hoaU4wb0dIem9zb2RoRTdKRS14aDhEaW1xWlE4OUI2cERqd2dTemRkWW1zMDZtQXZ1RFVTN1VfWTB5d09JNUJmUThQQ055YkptLVhrQVVVWFRHeURWRGVKemNuZTg3aFZzNWRWdThmUdIB6wFBVV95cUxQNmg0WmRTajMzTzYwemRQNFFJU1ppN0Z2dzc1aDJDQ3NXR2NGNFFEeWJmdllvWWU1UG4yLWtpSDFBMWVSR2JLb0xOVEdPWTFzQ2pCbnlnZTdGNjNyTjUwR0dDT3NPWGNoVldPMmJBNnJtS0NEMm5TZVFiVVhCSmpQN3djOG4wYUNiYklHdFlBQld5d1VzNVJvSVk1REFYX0hGaEhRekVMSE1UY2J3Q2FZUEw4cHluSGFkeGVFT2duNkxMZGFDaEREcTZ5TzlIYjlKTFlya0ZPTDlYcEpzWlVvUXFlWkk0M1k3ZWsw?oc=5",
-     "media": "Suara Merdeka Pekalongan",
+     "judul": "Irish Bella Melahirkan Anak Pertama dari Haldy Sabri, Kabar Bahagia di Hari Pertama 2027 - Hallo Sultra",
+     "tautan": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZWdmaDZPREhUbThzX0pKSnBBU0FwbVhiRHRzZm9BTzEyQzdNLTNmTk9YV3RZZ2ljM3VoUU15R2VOeVdDN0lyTUVTSVBLX0I1Y1VwMWRTNm9VZGZBTk94Y0t5YnhnNkRIUk51V2FHcTdsME56VzNOdC1nMzlFc3c3QjBoSGYySk16LWtGWlhEZ2doRUFiR18yNE8zZmpqRXhaQ0JLMTFJaEwxZmJUZFkyM0hXcENMVU9oS0d6RmVfdWw1QTZoRkhITmdybEJCN0JuOVBB0gHYAUFVX3lxTE9zWU5ycVlBZUhpZWJyMk5LY2o2UWY1ZGR1N1VjdUZ3SjR1VTRLWm1IVDFHY0FnanVMZElWVDlYNDBTVm5zRUVJbjZ0QTktUUFGSEF1bTBsemlBcDA0MmZpUG5GcjFtbXprQXBsdWFOeDd5V1N6ajNtQWFWaWNqVHpXR1VGSnBpdGZJcHE0X3paVEw0eHItU2xNc1FUOC1QOW9IMk9WMXBqX0F4cklhY2s4eDhhdlBwYnVBZ1FJQ2RtRHdtMGh4QjRjZnE1UnB4d2RNMHRONWNQdw?oc=5",
+     "media": "Hallo.id",
      "platform": "Google News",
-     "terbit": "2027-01-01T20:52+07:00",
-     "cuplikan": ""
-    },
-    {
-     "judul": "Awal Tahun Penuh Haru, Irish Bella dan Haldy Sabri Sambut Anak Pertama, Berat Bayinya 3,37 Kg - Timenews",
-     "tautan": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQOXdBUjRNS19oVk5VekRsTVZWbktYY0RqWTdzbUR0cV9yalZmalhyZDVOR3psd0lleG1yYkthNkQ3S003YkMzZkVwYXdqTTJUYVN0UG42OHpZa3dTSVllaUVPWFRvU0w1UUtYTjdaa0pTeHp2TzhSWVByeHgyT2hXZ0hfV295TVNMbU95c2hKbkFZSkpSbGVnZ1RKZVFVRTAxWWlaX3hoQUZPaU1XTUZOY3ppSHBFQkxkdHpnUGowODNScWZERVBEamowYU1aVlpWenNrQnphQTEwbUVH0gHiAUFVX3lxTE1UcG9KaVQxSHVxV0ZBR19GUkExZFFDeGhENEtyV0dhR1pDbHpTWlVKRDQyaElQN2N6RDBEc3VEb242bnpGdVQ5OHNpQWNscHdGR25iVFFCS0lCc0RXTHhuSEVaU0pHcHRIUnRxS0xQck5EdzBJOFBhQlZxR3RkclJGcGxsakluTERBd1ByR1c2TjNwWG5pZ0dCak5sdDAtZG5vSkx6MTl5Q3l0THBJbzZWdzdKYXpNYXJqZUJrRU5QMFVYcnJGUDBmY2EyNlVvS3NpUXNiaHVTRlhtU3puTzV5X1E?oc=5",
-     "media": "Timenews",
-     "platform": "Google News",
-     "terbit": "2027-01-01T20:34+07:00",
+     "terbit": "2027-01-02T06:35+07:00",
      "cuplikan": ""
     }
    ],
    "artikel": [
+    {
+     "jenis": "sumber",
+     "media": "Kaltim Post",
+     "judul": "Bukan Nama Biasa, Ini Makna Hasqiyal De Beule Sabri, Putra Irish Bella dan Haldy",
+     "url": "https://kaltimpost.jawapos.com/selebritas/2701020069/bukan-nama-biasa-ini-makna-hasqiyal-de-beule-sabri-putra-irish-bella-dan-haldy"
+    },
     {
      "jenis": "sumber",
      "media": "MediaKompeten",
@@ -831,26 +815,26 @@
     },
     {
      "jenis": "terkait",
-     "media": "Okezone Women",
-     "judul": "Selamat! Irish Bella Melahirkan Putra Pertama dari Haldy Sabri, Ini Namanya",
-     "url": "https://women.okezone.com/read/2027/01/01/629/3263219/selamat-irish-bella-melahirkan-putra-pertama-dari-haldy-sabri-ini-namanya"
+     "media": "20detik",
+     "judul": "Video: Kabar Bahagia Awal 2027, Irish Bella Melahirkan Anak Pertama dengan Haldy Sabri",
+     "url": "https://20.detik.com/detikupdate/20270101-270101030/video-kabar-bahagia-awal-2027-irish-bella-melahirkan-anak-pertama-dengan-haldy-sabri"
     },
     {
      "jenis": "terkait",
-     "media": "VIVA.co.id",
-     "judul": "Buka Tahun 2027 dengan Kabar Bahagia, Irish Bella Melahirkan Anak Pertama dari Haldy Sabri",
-     "url": "https://www.viva.co.id/gaya-hidup/showbiz/1954666-buka-tahun-2027-dengan-kabar-bahagia-irish-bella-melahirkan-anak-pertama-dari-haldy-sabri"
+     "media": "Okezone Women",
+     "judul": "Selamat! Irish Bella Melahirkan Putra Pertama dari Haldy Sabri, Ini Namanya",
+     "url": "https://women.okezone.com/read/2027/01/01/629/3263219/selamat-irish-bella-melahirkan-putra-pertama-dari-haldy-sabri-ini-namanya"
     }
    ]
   },
   {
-   "id": "418c2e19ef79",
+   "id": "fb1a3711f818",
    "tema": "kesehatan ibu",
    "peringkat": 2,
    "label": "Cianjur · Catat · Jabar · Tertinggi",
-   "skor": 9.0,
-   "ringkasan": "Isu ini dibahas dalam 3 berita dari 3 sumber pada 02 Jan 2027. Inti pemberitaan: “Miris! Cianjur Tertinggi Kasus Kehamilan Usia Anak di Jabar”. Topik yang sering muncul: jabar, cianjur, tertinggi, usia, kehamilan.",
-   "judul_utama": "Miris! Cianjur Tertinggi Kasus Kehamilan Usia Anak di Jabar",
+   "skor": 11.3,
+   "ringkasan": "Isu ini dibahas dalam 4 berita dari 4 sumber pada 02 Jan 2027. Inti pemberitaan: “Cianjur Catat Kehamilan Pertama Usia 16 Tahun ke Bawah Tertinggi di Jabar”. Topik yang sering muncul: jabar, cianjur, tertinggi, usia, kehamilan.",
+   "judul_utama": "Cianjur Catat Kehamilan Pertama Usia 16 Tahun ke Bawah Tertinggi di Jabar",
    "kata_kunci": [
     "jabar",
     "cianjur",
@@ -860,7 +844,6 @@
     "catat"
    ],
    "sorotan": [
-    "BPS Ungkap Cianjur Catat Kehamilan Anak Tertinggi di Jabar (MediaKompeten)",
     "Nyaris 20 Persen Perempuan di Jabar Hamil Pertama Sebelum Usia 19 Tahun, Cianjur Catat Rekor Tertinggi (Bukamata.id)"
    ],
    "sumber": [
@@ -870,6 +853,14 @@
      "media": "Bukamata.id",
      "platform": "Google News",
      "terbit": "2027-01-02T12:42+07:00",
+     "cuplikan": ""
+    },
+    {
+     "judul": "Cianjur Catat Kehamilan Pertama Usia 16 Tahun ke Bawah Tertinggi di Jabar",
+     "tautan": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUUdBNFFCUGVvWW1qMkVmR0FqNGpWWW9RRDhFdUh4a29OcTFYR2luUjZ1VDIyaldaTW4yeE9TTktqb0RnR1FmVHBGSjFiUnIwT1VEdWF2czM3OEE5Z3JqcHlRSVdVYVdsQm01UDRYc3B4c0FrWmxmem95aGFsVGNNMTBRc0hHQXBjLVN3d21NZ0kxWDg?oc=5",
+     "media": "gadget.qoo10.co.id",
+     "platform": "Google News",
+     "terbit": "2027-01-02T11:49+07:00",
      "cuplikan": ""
     },
     {
@@ -891,19 +882,174 @@
    ],
    "artikel": [
     {
+     "jenis": "sumber",
+     "media": "MediaKompeten",
+     "judul": "BPS Ungkap Cianjur Catat Kehamilan Anak Tertinggi di Jabar",
+     "url": "https://www.mediakompeten.co.id/kehamilan-anak-cianjur-tertinggi-jabar"
+    },
+    {
      "jenis": "terkait",
-     "media": "Media Indonesia",
-     "judul": "BMKG Catat 1.562 Gempa Guncang Jawa Barat dan 2,39 Juta Sambaran Petir sepanjang 2026",
-     "url": "https://mediaindonesia.com/jabar/berita/973559/bmkg-catat-1562-gempa-guncang-jawa-barat-dan-239-juta-sambaran-petir-sepanjang-2026"
+     "media": "Sukabumi Update",
+     "judul": "Cek Daftar 10 Besar Nilai TKA SMA Jawa Barat 2026, Kota Sukabumi Di Posisi Ketujuh - Sukabumi Update",
+     "url": "https://www.sukabumiupdate.com/jawa-barat/185678/cek-daftar-10-besar-nilai-tka-sma-jawa-barat-2026-kota-sukabumi-di-posisi-ketujuh"
+    },
+    {
+     "jenis": "terkait",
+     "media": "Harapan Rakyat",
+     "judul": "10,5 Juta Sambaran Petir di Jawa Barat Sepanjang 2026, Desember Paling Banyak",
+     "url": "https://www.harapanrakyat.com/2027/01/105-juta-sambaran-petir-di-jawa-barat-sepanjang-2026-desember-paling-banyak/"
     }
    ]
   },
   {
-   "id": "de3f3dff3862",
+   "id": "f664cae7fde2",
    "tema": "kesehatan ibu",
    "peringkat": 3,
+   "label": "Melahirkan · Anak · Laki · Seorang",
+   "skor": 9.9,
+   "ringkasan": "Isu ini dibahas dalam 4 berita dari 3 sumber antara 01 Jan 2027 dan 02 Jan 2027. Inti pemberitaan: “Saudari saya yang berusia 41 tahun bertindak sebagai ibu pengganti untuk saya dan melahirkan anak kembar, seorang laki-laki dan seorang perempuan, pada Hari Tahun Baru.”. Topik yang sering muncul: laki, anak, melahirkan, seorang, pengganti.",
+   "judul_utama": "Saudari saya yang berusia 41 tahun bertindak sebagai ibu pengganti untuk saya dan melahirkan anak kembar, seorang laki-laki dan seorang perempuan, pada Hari Tahun Baru.",
+   "kata_kunci": [
+    "laki",
+    "anak",
+    "melahirkan",
+    "seorang",
+    "pengganti",
+    "kembar"
+   ],
+   "sorotan": [
+    "Kabar Bahagia Awal 2027, Irish Bella Melahirkan Anak Laki-Laki - Sukabumi Update (Sukabumi Update)",
+    "Kakak perempuan itu menjadi ibu pengganti dan melahirkan anak kembar, membantu adik perempuannya mewujudkan mimpinya menjadi seorang ibu. (Vietnam.vn)"
+   ],
+   "sumber": [
+    {
+     "judul": "Saudari saya yang berusia 41 tahun bertindak sebagai ibu pengganti untuk saya dan melahirkan anak kembar, seorang laki-laki dan seorang perempuan, pada Hari Tahun Baru.",
+     "tautan": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOc0NPMlpVZ3hZTlVWeWtkOVo3MFBKRXkyREtreXFlRlpWQUM4cDJXYkJiMjVVSGJOZHhGZlFiMXI4d3FFZTJIa0kyb0tZdFdrSFhwV1dneENHM0NObGtoMU5nTzRlekVTZWNmRnJNTmpmYXZHNUs5eGp5QnZFbUh6cFVUU2lodDAySWR0VnpvYlZLUXh4dWxDS1RaX2Y?oc=5",
+     "media": "Vietnam.vn",
+     "platform": "Google News",
+     "terbit": "2027-01-02T15:36+07:00",
+     "cuplikan": ""
+    },
+    {
+     "judul": "Kabar Bahagia Awal 2027, Irish Bella Melahirkan Anak Laki-Laki - Sukabumi Update",
+     "tautan": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOa3pHRUxDVW9sbmpjdndXRkRCTHBzcEh2SlFsZkdjWW5NRDNWVEFnMjF5ZDFSOV91U0dkYkdGNW5nQTZ4UjJvSnAwU0cybGRpZGR3MjNMVFZBMWo4T0MxOGN1UXRhTFRLbjBpZ1lBeE13TExiQl9QUHpUajROc2FicXFpbHJsN3paanNCZjJlckxUdHpyZ3h2MUJ4MVR0ajN1QzJ1Zk43STjSAagBQVVfeXFMTnVRQlA2QzV1VkpTRm8zOGlhbEh5THZmNGlQY1NLZVRJSWdzZDBOTG5KRjNCQnk5ZFh6ZE5iZndIc2p4WnVoYWNWLVJDaURad1c3UkJ2eXdSbmdKTllhSWVGWkhncXlIQS03ZDh1M0pTUzduRzhqQ0o4M2VfZmt1ZXhKaXh3dDR0WE1rNTd3Qndic2lYblNFd0I4bFYzNEFTZGh4U19pY0JZ?oc=5",
+     "media": "Sukabumi Update",
+     "platform": "Google News",
+     "terbit": "2027-01-02T14:00+07:00",
+     "cuplikan": ""
+    },
+    {
+     "judul": "Kakak perempuan itu menjadi ibu pengganti dan melahirkan anak kembar, membantu adik perempuannya mewujudkan mimpinya menjadi seorang ibu.",
+     "tautan": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRW9FWDhIY00zS1RHNV9tMWdUZU1DYVJwbFVuSHAxamd5U3lqOVMzbHBQWUZ4bjBTMTZFeDdqX0NhMFIwUnRXYnFhWWlkVXp6WHpsOTUzd0Fad0c0bldfOUdnNjVXLWVGVnlmRm81R1FjN0xLai1mQWw4elFZeW9JcU5wZU9MZ3Y5akxxQ2FPV1VEUW5fRTcw?oc=5",
+     "media": "Vietnam.vn",
+     "platform": "Google News",
+     "terbit": "2027-01-02T09:31+07:00",
+     "cuplikan": ""
+    },
+    {
+     "judul": "Kabar Bahagia Tahun Baru, Irish Bella Dikaruniai Anak Laki-laki",
+     "tautan": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdWY0ajN1VTdfVHNfN3U4OGFJdjVSM0k2dUg1VkY0cmFnNjc2elVRYWJhRmJRRlBHMUI2Zy1ZLVBYTlhPZHZac3FMdmV5d3JBeXJlN3FCSU04RVdPX0tLcW9yeWpnUEFZZkFUUVBPcDByMUI1ampweUtiYUZNU2d1cWJlT0xEb2ZBNl96bm9DWHc?oc=5",
+     "media": "radarjakarta.id",
+     "platform": "Google News",
+     "terbit": "2027-01-02T06:45+07:00",
+     "cuplikan": ""
+    }
+   ],
+   "artikel": [
+    {
+     "jenis": "sumber",
+     "media": "Vietnam.vn",
+     "judul": "Saudari saya yang berusia 41 tahun bertindak sebagai ibu pengganti untuk saya dan melahirkan anak kembar, seorang laki-laki dan seorang perempuan, pada Hari Tahun Baru.",
+     "url": "https://www.vietnam.vn/id/chi-gai-41-tuoi-mang-thai-ho-em-sinh-doi-mot-trai-mot-gai-ngay-dau-nam"
+    },
+    {
+     "jenis": "sumber",
+     "media": "Sukabumi Update",
+     "judul": "Kabar Bahagia Awal 2027, Irish Bella Melahirkan Anak Laki-Laki - Sukabumi Update",
+     "url": "https://www.sukabumiupdate.com/seleb/185918/kabar-bahagia-awal-2027-irish-bella-melahirkan-anak-laki-laki"
+    },
+    {
+     "jenis": "sumber",
+     "media": "radarjakarta.id",
+     "judul": "Kabar Bahagia Tahun Baru, Irish Bella Dikaruniai Anak Laki-laki",
+     "url": "https://radarjakarta.id/kabar-bahagia-tahun-baru-irish-bella-dikaruniai-anak-laki-laki/"
+    },
+    {
+     "jenis": "terkait",
+     "media": "Ipol.id",
+     "judul": "Irish Bella Melahirkan Anak Ketiga di Hari Pertama 2027, Ini Nama dan Kondisi Sang Bayi",
+     "url": "https://ipol.id/2027/01/irish-bella-melahirkan-anak-ketiga-di-hari-pertama-2027-ini-nama-dan-kondisi-sang-bayi/"
+    },
+    {
+     "jenis": "terkait",
+     "media": "BeritaSatu.com",
+     "judul": "Irish Bella Melahirkan Putra Pertama dari Haldy Sabri pada Tahun Baru",
+     "url": "https://www.beritasatu.com/lifestyle/3053193/irish-bella-melahirkan-putra-pertama-dari-haldy-sabri-pada-tahun-baru"
+    }
+   ]
+  },
+  {
+   "id": "14b0c40b46d5",
+   "tema": "kesehatan ibu",
+   "peringkat": 4,
+   "label": "Dinkes · Samarinda · Tekankan · Cegah",
+   "skor": 6.6,
+   "ringkasan": "Isu ini dibahas dalam 2 berita dari 2 sumber pada 02 Jan 2027. Inti pemberitaan: “Cegah Kematian Bayi, Dinkes Samarinda Tekankan Pemantauan Kehamilan Sejak Dini”. Topik yang sering muncul: dinkes, samarinda, tekankan, cegah, kematian.",
+   "judul_utama": "Cegah Kematian Bayi, Dinkes Samarinda Tekankan Pemantauan Kehamilan Sejak Dini",
+   "kata_kunci": [
+    "dinkes",
+    "samarinda",
+    "tekankan",
+    "cegah",
+    "kematian",
+    "bayi"
+   ],
+   "sorotan": [],
+   "sumber": [
+    {
+     "judul": "Cegah Kematian Bayi, Dinkes Samarinda Tekankan Intervensi Sejak Ibu Hamil",
+     "tautan": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBSZTNQWGd4Um44QnpxTTN3R1FCejFpT2dwUFlVdlJkcUVzYl9NdHRDWDhZX3hFa1BlU0JCRWw4bGIwWnpQbGxYNS16NTlJMm84c3htVzl3?oc=5",
+     "media": "KutaiRaya.com",
+     "platform": "Google News",
+     "terbit": "2027-01-02T21:09+07:00",
+     "cuplikan": ""
+    },
+    {
+     "judul": "Cegah Kematian Bayi, Dinkes Samarinda Tekankan Pemantauan Kehamilan Sejak Dini",
+     "tautan": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTWNzY2Q2TTRQZ2RWUzRoLS0tWmwzWXdHalBJbXByYk13eWhiR2J4UTZrZ2lGbUgtZWdWWUdyUFVEUlR2TXRsb1lleG5NZTdUa3ExUnhndzlSMGpZX2o0OThYZGtJUlBlbU94WmdQZnQ5SkFXTGVqemdXal9fRUo5bEN5NHJjdnJNU28zcGpoUGRpd0pkcmczRXpvVTN4QVE?oc=5",
+     "media": "infosatu.co",
+     "platform": "Google News",
+     "terbit": "2027-01-02T10:21+07:00",
+     "cuplikan": ""
+    }
+   ],
+   "artikel": [
+    {
+     "jenis": "sumber",
+     "media": "infosatu.co",
+     "judul": "Cegah Kematian Bayi, Dinkes Samarinda Tekankan Pemantauan Kehamilan Sejak Dini",
+     "url": "https://infosatu.co/cegah-kematian-bayi-dinkes-samarinda-tekankan-pemantauan-kehamilan-sejak-dini/"
+    },
+    {
+     "jenis": "terkait",
+     "media": "PusaranMedia.com",
+     "judul": "Hingga November 2026, Dinkes Samarinda Mencatat Sebanyak 495 Kasus BBLR",
+     "url": "https://pusaranmedia.com/read/55298/hingga-november-2026-dinkes-samarinda-mencatat-sebanyak-495-kasus-bblr"
+    },
+    {
+     "jenis": "terkait",
+     "media": "EKSPOSKALTIM",
+     "judul": "495 Bayi Samarinda Lahir di Bawah 2,5 Kg, Picu Ancaman Stunting",
+     "url": "https://eksposkaltim.com/berita-19933-495-bayi-samarinda-lahir-di-bawah-25-kg-picu-ancaman-stunting.html"
+    }
+   ]
+  },
+  {
+   "id": "0bd41fb24dcf",
+   "tema": "kesehatan ibu",
+   "peringkat": 5,
    "label": "Turun · Hampir · Kematian · Kabupaten",
-   "skor": 6.8,
+   "skor": 6.5,
    "ringkasan": "Isu ini dibahas dalam 2 berita dari 2 sumber pada 02 Jan 2027. Inti pemberitaan: “Kematian Ibu di Kabupaten Bogor Turun Hampir 36 Persen pada 2026, Angka Kematian Bayi Ikut Menurun! - disway.id”. Topik yang sering muncul: kematian, kabupaten, bogor, hampir, turun.",
    "judul_utama": "Kematian Ibu di Kabupaten Bogor Turun Hampir 36 Persen pada 2026, Angka Kematian Bayi Ikut Menurun! - disway.id",
    "kata_kunci": [
@@ -943,208 +1089,113 @@
    ]
   },
   {
-   "id": "df7ef6272e5d",
-   "tema": "kesehatan ibu",
-   "peringkat": 4,
-   "label": "Edukasi · Kebidanan · Ngampilan · Keluarga",
-   "skor": 6.1,
-   "ringkasan": "Isu ini dibahas dalam 3 berita dari 1 sumber antara 01 Jan 2027 dan 02 Jan 2027. Inti pemberitaan: “Edukasi Kebidanan Komunitas Untuk Dua Keluarga Di Ngampilan”. Topik yang sering muncul: edukasi, ngampilan, keluarga, kebidanan, komunitas.",
-   "judul_utama": "Edukasi Kebidanan Komunitas Untuk Dua Keluarga Di Ngampilan",
-   "kata_kunci": [
-    "edukasi",
-    "ngampilan",
-    "keluarga",
-    "kebidanan",
-    "komunitas",
-    "kelurahan"
-   ],
-   "sorotan": [],
-   "sumber": [
-    {
-     "judul": "Edukasi Kebidanan Komunitas Dua Keluarga Di Kelurahan Ngampilan",
-     "tautan": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOSFJac2lEczVXNUNqdHB2bXluTUpyN0tIalhQWC1Pc3Q0OS1xWFZHRHlVcV9TbWFhZm14RzFkQ1JEb0ItbzAwNFVvbHd1ZXdhU2VkS1hyNkdwS19JSGFzN2JmNkljOUR4ZEU0bXRycnBvdG93V1lIcVY5RTBuZkxzM1N0aTJlWnN5WmFDdzJLRzJZcFQtbjFES3VaQklXbnVMaW5nZm1MTWd4RDQyaXZDZWJJRTZlTmUtZElsSmZzbTByYlNlQnlNUjlBN2c?oc=5",
-     "media": "Kompasiana.com",
-     "platform": "Google News",
-     "terbit": "2027-01-02T14:14+07:00",
-     "cuplikan": ""
-    },
-    {
-     "judul": "Memberikan Edukasi Untuk Dua Keluarga Di Ngampilan",
-     "tautan": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQ0xrR3ZpNUoxRlFYRl9MWDNGWkx3cFBOWDJ6VGpxWXZORjRXbngzYTBtNTg3N0lYYy0xYkhmZ2JqZWZ5c3ZiWUVBN1pmOUVkN25DTTJiN2kySEIzdkk4SVhtNWljdTZRZTNYSVlfQjZNb3c3aTlnWVhXdTJwRllEN3VjbXA2ZV9meUFxejlQUVU5VnZpeGEyM2ZtcHB1QUt0cFRUN1pnTFJ4WkIxWkVRR0hGTzJSb3h5?oc=5",
-     "media": "Kompasiana.com",
-     "platform": "Google News",
-     "terbit": "2027-01-01T23:44+07:00",
-     "cuplikan": ""
-    },
-    {
-     "judul": "Edukasi Kebidanan Komunitas Untuk Dua Keluarga Di Ngampilan",
-     "tautan": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQeldJVF9ob3ktNDhrVWpGZGFkUE1mbVlvamZnOWFBd1pwTXZBZF95ck9mZHUyRFpEM0FyVERVQUZTNWFwbnJDS2htM0p6LTBvVFdTOU9mbjV3REY1ZnJuczhqaHNvb2V2UmtDV00wNlpaWFFMT05Eb1BDQ2ZPb1dybFVYQXk2dzM1WkFaOXJ2dndpMktLaFFDRzB3TzZTc3lWZWRvVG1oeVhKMkJrdjBGX0ItMTRiMF81TVNNbUNfRWEzN2JlTzhIZV9NUQ?oc=5",
-     "media": "Kompasiana.com",
-     "platform": "Google News",
-     "terbit": "2027-01-01T21:07+07:00",
-     "cuplikan": ""
-    }
-   ],
-   "artikel": [
-    {
-     "jenis": "terkait",
-     "media": "https://spektroom.co.id/",
-     "judul": "Sekda Ambon Dorong Penguatan Kompetensi Bidan, Pelayanan Ibu dan Anak Jadi Perhatian",
-     "url": "https://spektroom.co.id/sekda-ambon-dorong-penguatan-kompetensi-bidan-pelayanan-ibu-dan-anak-jadi-perhatian/"
-    },
-    {
-     "jenis": "terkait",
-     "media": "Inipasti",
-     "judul": "Strategi Niche Marketing Prof Anwar Ramli, Bawa Unimerz Mengukir Prestasi dan Siapkan Lompatan 2027",
-     "url": "https://inipasti.com/strategi-niche-marketing-prof-anwar-ramli-bawa-unimerz-mengukir-prestasi-dan-siapkan-lompatan-2027/"
-    }
-   ]
-  },
-  {
-   "id": "4fee936f440d",
-   "tema": "kesehatan ibu",
-   "peringkat": 5,
-   "label": "Anak · Kembar · Seorang · Pengganti",
-   "skor": 5.2,
-   "ringkasan": "Isu ini dibahas dalam 2 berita dari 1 sumber pada 02 Jan 2027. Inti pemberitaan: “Kakak perempuan itu menjadi ibu pengganti dan melahirkan anak kembar, membantu adik perempuannya mewujudkan mimpinya menjadi seorang ibu.”. Topik yang sering muncul: seorang, pengganti, kembar, perempuan, melahirkan.",
-   "judul_utama": "Kakak perempuan itu menjadi ibu pengganti dan melahirkan anak kembar, membantu adik perempuannya mewujudkan mimpinya menjadi seorang ibu.",
-   "kata_kunci": [
-    "seorang",
-    "pengganti",
-    "kembar",
-    "perempuan",
-    "melahirkan",
-    "saya"
-   ],
-   "sorotan": [
-    "Saudari saya yang berusia 41 tahun bertindak sebagai ibu pengganti untuk saya dan melahirkan anak kembar, seorang laki-laki dan seorang perempuan, pada Hari Tahun Baru. (Vietnam.vn)"
-   ],
-   "sumber": [
-    {
-     "judul": "Saudari saya yang berusia 41 tahun bertindak sebagai ibu pengganti untuk saya dan melahirkan anak kembar, seorang laki-laki dan seorang perempuan, pada Hari Tahun Baru.",
-     "tautan": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOc0NPMlpVZ3hZTlVWeWtkOVo3MFBKRXkyREtreXFlRlpWQUM4cDJXYkJiMjVVSGJOZHhGZlFiMXI4d3FFZTJIa0kyb0tZdFdrSFhwV1dneENHM0NObGtoMU5nTzRlekVTZWNmRnJNTmpmYXZHNUs5eGp5QnZFbUh6cFVUU2lodDAySWR0VnpvYlZLUXh4dWxDS1RaX2Y?oc=5",
-     "media": "Vietnam.vn",
-     "platform": "Google News",
-     "terbit": "2027-01-02T15:36+07:00",
-     "cuplikan": ""
-    },
-    {
-     "judul": "Kakak perempuan itu menjadi ibu pengganti dan melahirkan anak kembar, membantu adik perempuannya mewujudkan mimpinya menjadi seorang ibu.",
-     "tautan": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRW9FWDhIY00zS1RHNV9tMWdUZU1DYVJwbFVuSHAxamd5U3lqOVMzbHBQWUZ4bjBTMTZFeDdqX0NhMFIwUnRXYnFhWWlkVXp6WHpsOTUzd0Fad0c0bldfOUdnNjVXLWVGVnlmRm81R1FjN0xLai1mQWw4elFZeW9JcU5wZU9MZ3Y5akxxQ2FPV1VEUW5fRTcw?oc=5",
-     "media": "Vietnam.vn",
-     "platform": "Google News",
-     "terbit": "2027-01-02T09:31+07:00",
-     "cuplikan": ""
-    }
-   ]
-  },
-  {
-   "id": "b51f98b7a18f",
+   "id": "9e76bc9eecdd",
    "tema": "kesehatan ibu",
    "peringkat": 6,
-   "label": "Refleksi · Aldi · Taher",
-   "skor": 4.5,
-   "ringkasan": "Isu ini dibahas dalam 1 berita dari 1 sumber pada 02 Jan 2027. Inti pemberitaan: “Refleksi Hidup Aldi Taher: Bersyukur Ibu Sembuh, Bisnis Berkembang Pesat - GenPI.co”. Topik yang sering muncul: refleksi, aldi, taher, bersyukur, sembuh.",
-   "judul_utama": "Refleksi Hidup Aldi Taher: Bersyukur Ibu Sembuh, Bisnis Berkembang Pesat - GenPI.co",
+   "label": "Aceh · Singkil · Terus",
+   "skor": 4.3,
+   "ringkasan": "Isu ini dibahas dalam 1 berita dari 1 sumber pada 02 Jan 2027. Inti pemberitaan: “RSUD Aceh Singkil Terus Berkomitmen Tingkatkan Layanan Medis”. Topik yang sering muncul: aceh, singkil, terus, berkomitmen, tingkatkan.",
+   "judul_utama": "RSUD Aceh Singkil Terus Berkomitmen Tingkatkan Layanan Medis",
    "kata_kunci": [
-    "refleksi",
-    "aldi",
-    "taher",
-    "bersyukur",
-    "sembuh",
-    "bisnis"
+    "aceh",
+    "singkil",
+    "terus",
+    "berkomitmen",
+    "tingkatkan",
+    "medis"
    ],
    "sorotan": [],
    "sumber": [
     {
-     "judul": "Refleksi Hidup Aldi Taher: Bersyukur Ibu Sembuh, Bisnis Berkembang Pesat - GenPI.co",
-     "tautan": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOY01KbXdPdDVsY3BsZnV3dHhNMWFMSDhLaEhNWWFDS3BaWnFCRDNZSjFSZGk1TjNocG93b3JEYnZuMmdjUkx6Q04xRWxxY1ZJMGpMTXpwZnI3SVhHNGR4NTVsRUlpa0psOXYxc3RNSW9RZ1dSRURVVzVad3kxWUp1d2lHR0hZNXF3MUhrMlNLUXpiWVc4UGJyNExQandHb19DRjVOQ3hDa9IBrAFBVV95cUxNXzlGdEJoLUJFcGdxU2duVXlzdy1XQVlHMjJibVEzWWZhYnpGOEFtaWV2Zmk4cDVFVmdpMW1iN2dsb3dfWEc1OWF4RVZpdk1wb05NelZqRk9CZTZ6bk5FVGtqMkhmaWJlTGRqVjEtQ190aFdRUXIxdmM1UkVYSDBZQUpROUZNNXBhOFowYzNWb1lCRUpwRF9HbndkMmpSUmlENng4dmhVME50YVot?oc=5",
-     "media": "GenPI.co",
+     "judul": "RSUD Aceh Singkil Terus Berkomitmen Tingkatkan Layanan Medis",
+     "tautan": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVnFyT2pmMmtMbkpHWGZwS0ZZZHBDNkZLcHMzOHdxcEpIWmFCb2hUZmY4eE1kcndDLXpMaWFmZ0pmbF9qZXYzOHRFRkpyUjkxUFYyT2owNV9iaFBlOTZsSGlCSHdaallVOWx6YlBaQ2ZzWW9VUkx4MDREZ1BHODNPQUk3MHR6enNmM1pwRURsMEZFbHlxV203aUZ3SEh5Q21Pa1RyTGY5TmtKVU9CY0k4?oc=5",
+     "media": "RRI.co.id",
      "platform": "Google News",
-     "terbit": "2027-01-02T20:00+07:00",
+     "terbit": "2027-01-03T00:26+07:00",
      "cuplikan": ""
     }
    ]
   },
   {
-   "id": "263a86144585",
+   "id": "160d0a2fca61",
    "tema": "kesehatan ibu",
    "peringkat": 7,
-   "label": "Caesar · Sempat · Inkubator",
-   "skor": 4.3,
-   "ringkasan": "Isu ini dibahas dalam 1 berita dari 1 sumber pada 02 Jan 2027. Inti pemberitaan: “Irish Bella dan Bayinya Sehat Usai Caesar, Sempat Inkubator 6 Jam”. Topik yang sering muncul: caesar, sempat, inkubator, jam, bayinya.",
-   "judul_utama": "Irish Bella dan Bayinya Sehat Usai Caesar, Sempat Inkubator 6 Jam",
+   "label": "Sepaku · Lowongan · Kerja",
+   "skor": 4.2,
+   "ringkasan": "Isu ini dibahas dalam 1 berita dari 1 sumber pada 02 Jan 2027. Inti pemberitaan: “RSUD Sepaku Buka Lowongan Kerja untuk 6 Posisi, Ada Formasi Lulusan SMK Kesehatan dan Akuntansi”. Topik yang sering muncul: sepaku, lowongan, kerja, posisi, formasi.",
+   "judul_utama": "RSUD Sepaku Buka Lowongan Kerja untuk 6 Posisi, Ada Formasi Lulusan SMK Kesehatan dan Akuntansi",
    "kata_kunci": [
-    "caesar",
-    "sempat",
-    "inkubator",
-    "jam",
-    "bayinya",
-    "sehat"
+    "sepaku",
+    "lowongan",
+    "kerja",
+    "posisi",
+    "formasi",
+    "lulusan"
    ],
    "sorotan": [],
    "sumber": [
     {
-     "judul": "Irish Bella dan Bayinya Sehat Usai Caesar, Sempat Inkubator 6 Jam",
-     "tautan": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTDI5M1g3bWx3d2N4b2NkTjdEWEllLU1ScEVKUHIxUzZ2RjVXc1RjVXUya3ZhUkZLSUJxaHU0dTJCWU1pQVJuYms2ZDNSQno4X193bVdoSXBuTmttRE9RNFFGZ0xZQXFjbFRtRHRYZ0RUU3F2VjRfZWFzQTJub240cFJvR3pmQmNwWHRxckRtd1NPVFgw?oc=5",
-     "media": "gadget.qoo10.co.id",
+     "judul": "RSUD Sepaku Buka Lowongan Kerja untuk 6 Posisi, Ada Formasi Lulusan SMK Kesehatan dan Akuntansi",
+     "tautan": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQaHR4NXBzRGIwX094MWN0WkpmS2ZOc1VxRWRCU3FlT3BBZGJITzF0Ql9jU3d3RkpTTm5PZmt4VjhpRzRqN0VuN1lWbkRaUFIxZEwzeW45RUhvTFM5NENxWHF6Z3JFMllTY1BBaS1JMlNRZkdMQXRLMW5lM1NzdmcxWlMzVVZGLVJia1MxWHd4bW5lNVFXczhfQWpXT24xaHV4elpteS10cTI5aVFfRU45ZEFvNTgwMm5YQkU4MUVDQ01oUnBpNVhXbVlhbG8wdDRjQ3RNR1lBR29vbEdQ?oc=5",
+     "media": "Tribunkaltim.co",
      "platform": "Google News",
-     "terbit": "2027-01-02T18:18+07:00",
+     "terbit": "2027-01-02T22:04+07:00",
      "cuplikan": ""
     }
    ]
   },
   {
-   "id": "0a400e70e4eb",
+   "id": "c595c6c78684",
    "tema": "kesehatan ibu",
    "peringkat": 8,
-   "label": "Wabup · Lahmuddin · Buka",
-   "skor": 4.2,
-   "ringkasan": "Isu ini dibahas dalam 1 berita dari 1 sumber pada 02 Jan 2027. Inti pemberitaan: “Wabup Lahmuddin Buka LimbaTihu Cup Jilid III di Paguyaman Pantai”. Topik yang sering muncul: wabup, lahmuddin, buka, limbatihu, cup.",
-   "judul_utama": "Wabup Lahmuddin Buka LimbaTihu Cup Jilid III di Paguyaman Pantai",
+   "label": "Maruli · Siahaan · Hadiri",
+   "skor": 4.1,
+   "ringkasan": "Isu ini dibahas dalam 1 berita dari 1 sumber pada 02 Jan 2027. Inti pemberitaan: “Maruli Siahaan Hadiri Syukuran Ulang Tahun ke-75 Ibu Tiaman br. Tamba, Pererat Silaturahmi dalam Sukacita Tahun Baru”. Topik yang sering muncul: maruli, siahaan, hadiri, syukuran, ulang.",
+   "judul_utama": "Maruli Siahaan Hadiri Syukuran Ulang Tahun ke-75 Ibu Tiaman br. Tamba, Pererat Silaturahmi dalam Sukacita Tahun Baru",
    "kata_kunci": [
-    "wabup",
-    "lahmuddin",
-    "buka",
-    "limbatihu",
-    "cup",
-    "jilid"
+    "maruli",
+    "siahaan",
+    "hadiri",
+    "syukuran",
+    "ulang",
+    "tiaman"
    ],
    "sorotan": [],
    "sumber": [
     {
-     "judul": "Wabup Lahmuddin Buka LimbaTihu Cup Jilid III di Paguyaman Pantai",
-     "tautan": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPaE02d0hyMDltZF92TGZ4b3hVWHBxN29ERDdsRERVeWF5QTRudVc1anIyUllURThnYnh0NUpPdjBRc2FFcjFlT1FNRVIxX0xjU2t6QV9rOFVISFNqRzNoTENhWWtUUEJnYUdDdnZlU2V3U3JZYzJIQ0xEaTVRMmhIeGx6WkRwRXhTVkdFY05n?oc=5",
-     "media": "Dulohupa.id",
+     "judul": "Maruli Siahaan Hadiri Syukuran Ulang Tahun ke-75 Ibu Tiaman br. Tamba, Pererat Silaturahmi dalam Sukacita Tahun Baru",
+     "tautan": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNZk9vRGVxS2NfN0thWVFLaGRjeU9saHZhRXVhd2pET3VBUm5qUk5ra1A1X1h4WGlJSExuazJOLXZSQXhwb2N0YnptQkdDVEltcDQzeDZwMC1GWHlxcm4wbGEzclFoMU82ZVNwcld6SXNvN29LWHFmcFZ2Y1ZjdHlwWGxET2gyVjJDR2p6VXFudWdNeVZibjJGZGVoNjBZMEJiWEFweUNDV3A0QVUyMjBxeWhCNmdjbW45MVpPQWx0RnoyV0RNMk5PNUlhcGZKWVJIU210bWhBMmxXbUJDYWZvaEQtZDRQcTdSZUpQdmNDZk9HQW5jajExYlV3?oc=5",
+     "media": "Medan Pos",
      "platform": "Google News",
-     "terbit": "2027-01-02T16:52+07:00",
+     "terbit": "2027-01-02T21:09+07:00",
      "cuplikan": ""
     }
    ]
   },
   {
-   "id": "a4912ce21c61",
+   "id": "6ea09f4b2e2c",
    "tema": "kesehatan ibu",
    "peringkat": 9,
-   "label": "Utang · Lunas · Amanah",
-   "skor": 4.2,
-   "ringkasan": "Isu ini dibahas dalam 1 berita dari 1 sumber pada 02 Jan 2027. Inti pemberitaan: “Utang BPJS Lunas, Amanah Belum Tuntas »”. Topik yang sering muncul: utang, lunas, amanah, tuntas, bpjs.",
-   "judul_utama": "Utang BPJS Lunas, Amanah Belum Tuntas »",
+   "label": "Dugaan · Penipuan · Mitra",
+   "skor": 4.1,
+   "ringkasan": "Isu ini dibahas dalam 1 berita dari 1 sumber pada 02 Jan 2027. Inti pemberitaan: “Di Balik Kasus Dugaan Penipuan Mitra MBG, Ada Kisah Ibu yang Berjuang untuk Anaknya”. Topik yang sering muncul: dugaan, penipuan, mitra, mbg, kisah.",
+   "judul_utama": "Di Balik Kasus Dugaan Penipuan Mitra MBG, Ada Kisah Ibu yang Berjuang untuk Anaknya",
    "kata_kunci": [
-    "utang",
-    "lunas",
-    "amanah",
-    "tuntas",
-    "bpjs"
+    "dugaan",
+    "penipuan",
+    "mitra",
+    "mbg",
+    "kisah",
+    "berjuang"
    ],
    "sorotan": [],
    "sumber": [
     {
-     "judul": "Utang BPJS Lunas, Amanah Belum Tuntas »",
-     "tautan": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBXQ05xckdOUjZaVHFmQTl2SngyN09uTkJUUFdZbklFaER5YlE4N2w4TmptWTk1WlctSWdFd183cC1jc3hXekY1UVB3X0t5dGtzdVpmb2tubUpDa1EtN1JaOVU3bVdJbWh6dzRvZjkzSHRpMzjSAXhBVV95cUxNQ21ORWxNWU40dXljWmtMTVRuazJhdU5lbkFFMTJaZE5ZU0cwc084V2xkSTlMSHpwdGpfNHFQOTJ5b214eG4zeG5yb3VwNS1GY25DNmxpbzN1cDBfMHZ6OS1CblV1V01NTVBtVlA4SDNQYnVJZ3RJQUQ?oc=5",
-     "media": "dialeksis.com",
+     "judul": "Di Balik Kasus Dugaan Penipuan Mitra MBG, Ada Kisah Ibu yang Berjuang untuk Anaknya",
+     "tautan": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVEdtSzVuLXRlY2UxLXUza0t3T3MyenhxbVdBamZBUng2Y2hGdGk2N0pjdXdIS1VzOVdXQ2FDRnRHblBZTXJEd3pRM2NtWE1uNXo5RThXM0dOUHdoeWNRdU9UMnZadkdaQWhwZGcxNTlnNXJSWC03WE1CNlRpQ3J5UEMtaTN0eGFFQ3FRYms5clMtUDdydkx5WHN2X0U2dVpzTHNJbElrbHpjaHBqRUJB?oc=5",
+     "media": "Javasatu.com",
      "platform": "Google News",
-     "terbit": "2027-01-02T16:30+07:00",
+     "terbit": "2027-01-02T20:52+07:00",
      "cuplikan": ""
     }
    ]
